@@ -2,8 +2,8 @@
 
 ## ⬇️ Installing Flashcord
 
-### - 🔌 Replugged (Recommended)
+### [- 🔌 Replugged (Recommended)]
 
-### - ✨ Vencord
+### [- ✨ Vencord]
 
-### - 🩹 BetterDiscord
+### [- 🩹 BetterDiscord]
