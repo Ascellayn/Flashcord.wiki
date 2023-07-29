@@ -33,4 +33,5 @@ Congratulations, you have installed Flashcord SID!
 - Open your User Settings
 - Click on the "Themes" Tab
 - **Cut everything** inside your Themes' box and **paste it back in**.
+
 This should force update Flashcord. If not, please ask for support in the [SGN Discord Server](https://discord.gg/z93kHwGuZt).
