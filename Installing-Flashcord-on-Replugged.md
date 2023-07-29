@@ -16,7 +16,8 @@ Installing Stable on Replugged is the easiest thing ever! [Simply click here and
 ```
 - Click the "Apply Changes" button.
 Congratulations, you have installed Flashcord SID!
-### 🔥 Force Updating Flashcord **Unstable (SID)**
+
+### 💪 Force Updating Flashcord
 Sometimes when something horribly goes wrong after an update, a Hotfix (HF) update will happen, however Replugged doesn't always update immediately Flashcord in those cases.
 
 - Open your User Settings
