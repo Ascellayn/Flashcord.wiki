@@ -26,4 +26,5 @@ Sometimes when something horribly goes wrong after an update, a Hotfix (HF) upda
 - Navigate to the "Network" Tab
 - Make sure that the "Disable cache" checkbox is blue
 - Click the "Apply Changes" button.
+
 Flashcord SID should now be updated no matter what. If you are still unable to update, please follow the announcements in the [SGN Discord Server](https://discord.gg/z93kHwGuZt) and or ask for support.
