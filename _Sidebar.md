@@ -1,5 +1,9 @@
-Test
+# 📸 The Flashcord Wiki
 
-Test
+## ⬇️ Installing Flashcord
 
-Test
+### - 🔌 Replugged (Recommended)
+
+### - ✨ Vencord
+
+### - 🩹 BetterDiscord
