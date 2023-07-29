@@ -1,1 +1,40 @@
-content
+# Please remember...
+## Flashcord doesn't fully support BetterDiscord as of right now, it will in the far future. But not right now.
+
+Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
+
+🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme.
+
+🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.=
+
+### 🦺 Installing Flashcord **Stable (STB)**
+- Open your User Settings
+- Click on the "QuickCSS" Tab
+- Paste the following line of code at the **very top of your QuickCSS**
+```
+https://raw.githubusercontent.com/SiriusBYT/flashcord/main/src/main.css
+```
+- Click the "Save" (💾 Floppy Disk) and then the "Update" (🔄️) button.
+Congratulations, you have installed Flashcord Stable!
+
+### 🔥 Installing Flashcord **Unstable (SID)**
+- Open your User Settings
+- Click on the "QuickCSS" Tab
+- Paste the following line of code at the **very top of your QuickCSS**
+```
+https://sirio-network.com/flashcord/fc-sndl.css
+```
+- Click the "Save" (💾 Floppy Disk) and then the "Update" (🔄️) button.
+Congratulations, you have installed Flashcord SID!
+
+### 💪 Force Updating Flashcord
+Sometimes when something horribly goes wrong after an update, a Hotfix (HF) update will happen, however Replugged doesn't always update immediately Flashcord in those cases.
+
+- Open your User Settings
+- Click on the "QuickCSS" Tab
+- Open Discord's DevTools by pressing **CTRL + SHIFT + I**
+- Navigate to the "Network" Tab
+- Make sure that the "Disable cache" checkbox is blue
+- Click the "Save" (💾 Floppy Disk) and then the "Update" (🔄️) button.
+
+Flashcord SID should now be updated no matter what. If you are still unable to update, please ask for support in the [SGN Discord Server](https://discord.gg/z93kHwGuZt).
