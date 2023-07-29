@@ -1,5 +1,5 @@
 # Please remember...
-## Flashcord doesn't fully support Vencord as of right now, it will in the future. But not right now.
+## Flashcord doesn't fully support Vencord as of right now, it will in the close future. But not right now.
 ### [Please consider using Replugged if possible.](https://replugged.dev/)
 
 Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
