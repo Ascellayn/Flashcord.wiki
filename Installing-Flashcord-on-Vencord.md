@@ -1,1 +1,33 @@
-content
+Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
+
+**⚠️ Warning: Vencord has issues auto-updating Flashcord. Make sure to read the section about Force Updating.**
+
+🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme.
+
+🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.=
+
+### 🦺 Installing Flashcord **Stable (STB)**
+- Open your User Settings
+- Click on the "Themes" Tab
+- Paste the following line of code inside the **Themes' box**
+```
+https://raw.githubusercontent.com/SiriusBYT/flashcord/main/src/main.css
+```
+- Click anywhere besides the Themes' box.
+Congratulations, you have installed Flashcord Stable!
+
+### 🔥 Installing Flashcord **Unstable (SID)**
+- Open your User Settings
+- Click on the "Themes" Tab
+- Paste the following line of code inside the **Themes' box**
+```
+https://sirio-network.com/flashcord/fc-sndl.css
+```
+- Click anywhere besides the Themes' box.
+Congratulations, you have installed Flashcord SID!
+
+### 💪 Force Updating Flashcord
+- Open your User Settings
+- Click on the "Themes" Tab
+- **Cut everything** inside your Themes' box and **paste it back in**.
+This should force update Flashcord. If not, please ask for support in the [SGN Discord Server](https://discord.gg/z93kHwGuZt).
