@@ -21,8 +21,8 @@
 #### [+ 🖼️ Custom Background Image]()
 
 
-## [🧨 Common Issues]()
+## [🧨 Common Issues](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-common-issues)
 
-### [+ 🤷 Broken Friends Tab]()
+### [+ 🤷 Broken Friends Tab](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-broken-friends-tab)
 
-### [+ 😭 Lag]()
+### [+ 😭 Lag](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-lag)
