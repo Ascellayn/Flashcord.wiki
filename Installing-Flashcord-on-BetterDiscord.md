@@ -9,14 +9,9 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.=
 
 ### 🦺 Installing Flashcord **Stable (STB)**
-- Open your User Settings
-- Click on the "QuickCSS" Tab
-- Paste the following line of code at the **very top of your QuickCSS**
 ```
-https://raw.githubusercontent.com/SiriusBYT/flashcord/main/src/main.css
+Flashcord currently does not support BetterDiscord as it is in the process of getting Store Approved. Please hold and use SID while it happens.
 ```
-- Click the "Save" (💾 Floppy Disk) and then the "Update" (🔄️) button.
-Congratulations, you have installed Flashcord Stable!
 
 ### 🔥 Installing Flashcord **Unstable (SID)**
 - Open your User Settings
