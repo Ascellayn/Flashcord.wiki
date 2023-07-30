@@ -24,7 +24,7 @@ https://sirio-network.com/flashcord/fc-sndl.css
 Congratulations, you have installed Flashcord SID!
 
 ### 💪 Force Updating Flashcord
-Sometimes when something horribly goes wrong after an update, a Hotfix (HF) update will happen, however Replugged doesn't always update immediately Flashcord in those cases.
+Sometimes when something horribly goes wrong after an update, a Hotfix (HF) update will happen, however BetterDiscord doesn't always update immediately Flashcord in those cases.
 
 - Open your User Settings
 - Click on the "QuickCSS" Tab
