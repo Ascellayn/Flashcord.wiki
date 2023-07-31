@@ -42,4 +42,9 @@ Flashcord was built around the "Channel Emojis" Experiment, it is **HEAVILY reco
 There are no easy ways to Enable Discord Experiments.
 You are on your own. Good luck new blood.
 If it's too hard to do it, use another client.
+
+One of our Closed Alpha folks recommend using the following NON-STORE plugin.
+This is entirely your risk to do this. Flashcord and its developer will not be responsible if this causes problems.
+
+https://github.com/haiku-balls/betterdiscord-plugins/blob/main/plugins/EnableExperiments.plugin.js
 ```
