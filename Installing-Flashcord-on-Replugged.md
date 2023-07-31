@@ -28,3 +28,14 @@ Sometimes when something horribly goes wrong after an update, a Hotfix (HF) upda
 - Click the "Apply Changes" button.
 
 Flashcord SID should now be updated no matter what. If you are still unable to update, please follow the announcements in the [SGN Discord Server](https://discord.gg/z93kHwGuZt) and or ask for support.
+
+### 😀 Enabling the Channel Emojis Experiment
+Flashcord was built around the "Channel Emojis" Experiment, it is **HEAVILY recommended** to enable it.
+- Open your User Settings
+- Click on the "General" Tab in the Replugged Section
+- Check the "Enable Discord Experiments" toggle and ignore the warning, **no one has been banned for using custom Discord clients or experiments**, you will be safe
+- Reopen your User Settings
+- Scroll down and click on the "Experiments" Tab
+- Type in the search box "Channel Emojis"
+- Click on the experiment and change the "Bucket Override" from whatever it was to "Treatment 2".
+Congratulations! You now have the required minimum for a good Flashcord Experience!
