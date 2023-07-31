@@ -10,7 +10,8 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 
 ### 🦺 Installing Flashcord **Stable (STB)**
 ```
-Flashcord currently does not support BetterDiscord as it is in the process of getting Store Approved. Please hold and use SID while it happens.
+Flashcord currently does not support BetterDiscord as it is in the process of getting Store Approved.
+Please hold and use SID while it happens.
 ```
 
 ### 🔥 Installing Flashcord **Unstable (SID)**
@@ -34,3 +35,9 @@ Sometimes when something horribly goes wrong after an update, a Hotfix (HF) upda
 - Click the "Save" (💾 Floppy Disk) and then the "Update" (🔄️) button.
 
 Flashcord SID should now be updated no matter what. If you are still unable to update, please ask for support in the [SGN Discord Server](https://discord.gg/z93kHwGuZt).
+
+### 😀 Enabling the Channel Emojis Experiment
+Flashcord was built around the "Channel Emojis" Experiment, it is **HEAVILY recommended** to enable it.
+```
+I didn't manage to figure out how the hell to do this, but instructions will be here later.
+```
