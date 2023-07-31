@@ -12,3 +12,10 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 | 🪟 Windows   | ✅ Perfect Compatibility | ⚠️ Missing Plugins, some compatible, seems fine | ⚠️ Missing & Incompatible Plugins, seems fine    |
 | 🍎 MacOS     | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ❓Unknown Compatibility                          |
 | 🐧 GNU/Linux | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ⚠️ Missing & Incompatible Plugins + Weird Issues |
+
+### Release Cycle:
+
+| Flashcord Version              | Alpha (2023)| Beta (2023) | Gamma (2024)  | Delta (2024) | Release (2024?) |
+|:-------------------------------|-------------|-------------|---------------|--------------|-----------------|
+| Flashcord SID Update Frequency | Every Night | Every Night | Every 2 Days  | Every 2 Days | Entirely Random |
+| Flashcord STB Update Frequency | Every Week  | Every Week  | Every 2 Weeks | Every Month  | Entirely Random |
