@@ -39,5 +39,7 @@ Flashcord SID should now be updated no matter what. If you are still unable to u
 ### 😀 Enabling the Channel Emojis Experiment
 Flashcord was built around the "Channel Emojis" Experiment, it is **HEAVILY recommended** to enable it.
 ```
-I didn't manage to figure out how the hell to do this, but instructions will be here later.
+There are no easy ways to Enable Discord Experiments.
+You are on your own. Good luck new blood.
+If it's too hard to do it, use another client.
 ```
