@@ -36,3 +36,15 @@ Congratulations, you have installed Flashcord SID!
 - **Cut everything** inside your Themes' box and **paste it back in**.
 
 This should force update Flashcord. If not, please ask for support in the [SGN Discord Server](https://discord.gg/z93kHwGuZt).
+
+
+### 😀 Enabling the Channel Emojis Experiment
+Flashcord was built around the "Channel Emojis" Experiment, it is **HEAVILY recommended** to enable it.
+- Open your User Settings
+- Click on the "Plugins" Tab in the Vencord Section
+- Enable the "Experiments" Plugin and restart Discord as it asks you to do so.
+- Reopen your User Settings
+- Scroll down and click on the "Experiments" Tab
+- Type in the search box "Channel Emojis"
+- Click on the experiment and change the "Bucket Override" from whatever it was to "Treatment 2".
+Congratulations! You now have the required minimum for a good Flashcord Experience!
