@@ -8,7 +8,7 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.
 
-### 🛟 Installing Flashcord **Stable for BetterDiscord (STB-BD)** [NOT RECOMMENDED]
+### 🛟 Installing Flashcord **Stable for BetterDiscord (STB-BD)** [NOT RECOMMENDED, at least right now]
 ```
 Flashcord currently does not support BetterDiscord as it is in the process of getting Store Approved.
 Please hold and use SID while it happens.
@@ -53,3 +53,13 @@ This is entirely your risk to use the following plugin.
 
 https://github.com/haiku-balls/betterdiscord-plugins/blob/main/plugins/EnableExperiments.plugin.js
 ```
+
+### 💉 Required Plugins
+Thanks to the help of certain developers, Flashcord can work much better thanks to them! The following plugins are required:
+- ⚠️ No BetterDiscord Alternative for [Magnificent](https://github.com/Socketlike/Magnificent) by [Socketlike](https://github.com/Socketlike) currently exists for BetterDiscord (that is in the BD Store).
+
+This plugin is required because **otherwise, zooming into images by hovering on them will be extremely blurry**, having this plugin prevents you from thus having to take a trip back to your web browser to see small images. However, as BetterDiscord does not currently have such a weird and specific plugin, hovering on certain images WILL cause them to be insanely blurry.
+
+- ⚠️ No BetterDiscord Alternative for [LegalDiscordBypasses](https://github.com/Tharki-God/LegalDiscordBypasses) by [Tharki-God](https://github.com/Tharki-God) currently exists for BetterDiscord (that is in the BD Store).
+
+If you do not have Discord Nitro, this plugin is required as certain **Flashcord themes such as the Custom Background Image Theme is actually set to a Discord Nitro Theme internally** (which helps me to not make it ultra-jank to activate it), this plugin lets you activate those themes without Nitro. As this plugin does not exist for BetterDiscord as far as I am aware on the store, unfortunately you will need Discord Nitro to activate the Custom Background Image Theme of Flashcord.
