@@ -16,9 +16,10 @@
 
 ### [- 🧾 Variables]()
 
-#### [+ 🏗️ Understanding "Modules"]()
-
 #### [+ 🖼️ Custom Background Image]()
+
+### [- 🏗️ Flashcord Modules]()
+
 
 
 ## [🧨 Common Issues](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-common-issues)
