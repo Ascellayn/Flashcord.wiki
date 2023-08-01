@@ -39,3 +39,13 @@ Flashcord was built around the "Channel Emojis" Experiment, it is **HEAVILY reco
 - Type in the search box "Channel Emojis"
 - Click on the experiment and change the "Bucket Override" from whatever it was to "Treatment 2".
 Congratulations! You now have the required minimum for a good Flashcord Experience!
+
+### 💉 Required Plugins
+Thanks to the help of certain developers, Flashcord can work much better thanks to them! The following plugins are required:
+- [Magnificent](https://github.com/Socketlike/Magnificent) by [Socketlike](https://github.com/Socketlike) [(Click here to Install)](https://replugged.dev/install?identifier=lib.evelyn.Magnificent)
+
+This plugin is required because **otherwise, zooming into images by hovering on them will be extremely blurry**, having this plugin prevents you from thus having to take a trip back to your web browser to see small images.
+
+- [LegalDiscordBypasses](https://github.com/Tharki-God/LegalDiscordBypasses) by [Tharki-God](https://github.com/Tharki-God) [(Click here to Install)](https://replugged.dev/install?identifier=dev.tharki.LegalDiscordBypasses)
+
+If you do not have Discord Nitro, this plugin is required as certain **Flashcord themes such as the Custom Background Image Theme is actually set to a Discord Nitro Theme internally** (which helps me to not make it ultra-jank to activate it), this plugin lets you activate those themes without Nitro.
