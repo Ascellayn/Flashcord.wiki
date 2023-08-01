@@ -13,9 +13,4 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 | 🍎 MacOS     | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ❓Unknown Compatibility                          |
 | 🐧 GNU/Linux | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ⚠️ Missing & Incompatible Plugins + Weird Issues |
 
-### Release Cycle:
-
-| Flashcord Version              | Alpha (2023)| Beta (2023) | Gamma (2024)  | Delta (2024) | Release (2024?) |
-|:-------------------------------|-------------|-------------|---------------|--------------|-----------------|
-| Flashcord SID Update Frequency | Every Night | Every Night | Every 2 Days  | Every 2 Days | Entirely Random |
-| Flashcord STB Update Frequency | Every Week  | Every Week  | Every 2 Weeks | Every Month  | Entirely Random |
+### Flashcord is currently in Beta. The next major Flashcord Version will be "Gamma", set to release near 2024.
