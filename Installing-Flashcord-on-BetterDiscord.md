@@ -13,7 +13,9 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 Flashcord currently does not support BetterDiscord as it is in the process of getting Store Approved.
 Please hold and use SID while it happens.
 
-BetterDiscord's store approval process is... Rather strict. I have to make an entirely separate version of Flashcord just for BetterDiscord and it may take a while (because priorities). Consider seriously using SID.
+BetterDiscord's store approval process is... Rather strict.
+I have to make an entirely separate version of Flashcord just for BetterDiscord
+and it may take a while (because priorities). Consider seriously using SID.
 ```
 
 ### 🔥 Installing Flashcord **Unstable (SID)**
