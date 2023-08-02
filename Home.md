@@ -16,4 +16,6 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 ### Flashcord is currently in Beta. The next major Flashcord Version will be "Gamma", set to release near 2024.
 
 ## Want to extend your Flashcord Experience? Consider looking at [The Flashcord Module Store](https://sirio-network.com/flashcord/store)!
-Notice: The store isn't finished. The Flashcord Module Store will regroup official and community made extensions to Flashcord, for example, do you miss the old useless chat effects that got removed in Beta such as rainbow and spin? Well this can be brought back with modules!
+Notice: The store isn't finished. Hell, it doesn't even exist yet cause I'm slow.
+
+The Flashcord Module Store will regroup official and community made extensions to Flashcord, for example, do you miss the old useless chat effects that got removed in Beta such as rainbow and spin? Well this can be brought back with modules!
