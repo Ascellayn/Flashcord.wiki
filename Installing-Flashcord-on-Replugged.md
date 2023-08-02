@@ -6,7 +6,7 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 
 ### 🦺 Installing Flashcord **Stable (STB)**
 Installing Stable on Replugged is the easiest thing ever! [Simply click here and accept the prompt!](https://replugged.dev/install?identifier=com.sirio-network.flashcord)
-#### WARNING: Flashcord Stable is no longer available for Replugged users via the Replugged Store due to certain partsof Flashcord that were accidentally approved when in the end they weren't intended to be. The link to install stable thus probably no longer works.
+#### WARNING: Flashcord Stable is no longer available for Replugged users via the Replugged Store due to certain parts of Flashcord that were accidentally approved when in the end they weren't intended to be. As I do not want to compromise on features, Flashcord is thus no longer approved by the Replugged Team. The link to install stable thus probably no longer works.
 
 ### 🔥 Installing Flashcord **Unstable (SID)**
 - Open your User Settings
