@@ -12,6 +12,10 @@
 
 ### [- ☎️ Android](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Android)
 
+## 💬 How-To Flashcord
+
+### [- 🎉 Chat Effects]()
+
 ## 🖌️ Customizing Flashcord
 
 ### [- 🧾 Variables]()
