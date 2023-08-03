@@ -1,0 +1,42 @@
+Chat Effects are a major feature of Flashcord, it adds a whole new layer of expression to messaging!
+
+Using Chat Effects is insanely simple, you just add a (non-working) specific link at the end of your message and Flashcord interprets that as a Chat Effect! The reason you need to use a link is because that is the only solution without JavaScript. Chat Effects also work for attachments and embeds.
+
+```
+I did not bloat Flashcord I swear http://flashcord/small
+```
+
+For example, sending the following text in any channel results in this:
+
+![](https://sirio-network.com/flashcord/wiki/chat-effects/small.png)
+
+# 🎉 The Full List of Chat Effects
+
+## 🤏 Small Message Effect (http://flashcord/small)
+```
+I did not bloat Flashcord I swear http://flashcord/small
+```
+![](https://sirio-network.com/flashcord/wiki/chat-effects/small.png)
+
+## 🌊 Shaking Message Effect (http://flashcord/shake)
+```
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA- http://flashcord/shake
+[GIF is an attachment]
+```
+![](https://sirio-network.com/flashcord/wiki/chat-effects/shake.gif)
+
+## 🎬 Dramatic Message Effect (http://flashcord/dramatic)
+```
+# I like cheese. http://flashcord/dramatic
+```
+![](https://sirio-network.com/flashcord/wiki/chat-effects/dramatic.gif)
+
+## 🥛 Fade from the Bottom Effect (http://flashcord/fade-bottom)
+```
+This is America. http://flashcord/fade-bottom
+[Sticker: Gun]
+```
+![](https://sirio-network.com/flashcord/wiki/chat-effects/fade-bottom.gif)
+
+# ⁉️ Where's the rest of the Flashcord Alpha Chat Effects?
+They were removed due to performance issues. However a Flashcord Module is available if you want them back, note that everyone you talk to needs to have the module or they will not see the effect. Check it out on the [Flashcord Modules Store](https://sirio-network.com/flashcord/store).
