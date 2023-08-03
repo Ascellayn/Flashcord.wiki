@@ -1,6 +1,6 @@
 Chat Effects are a major feature of Flashcord, it adds a whole new layer of expression to messaging!
 
-Using Chat Effects is insanely simple, you just add a (non-working) specific link at the end of your message and Flashcord interprets that as a Chat Effect! The reason you need to use a link is because that is the only solution without JavaScript. Chat Effects also work for attachments and embeds.
+Using Chat Effects is insanely simple, you just add a (non-working) specific link at the end of your message and Flashcord interprets that as a Chat Effect! The reason you need to use a link is because that is the only solution without JavaScript. Certain chat Effects also work for attachments and embeds. Only the 8 last messages can have chat effects, this is a measure taken to reduce lag.
 
 ```
 I did not bloat Flashcord I swear http://flashcord/small
