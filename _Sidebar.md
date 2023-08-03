@@ -18,7 +18,7 @@
 
 ## 🖌️ Customizing Flashcord
 
-### [- 🧾 Variables]()
+### [- 🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables)
 
 #### [+ 🖼️ Custom Background Image]()
 
