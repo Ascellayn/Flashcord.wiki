@@ -22,7 +22,7 @@
 
 #### [+ 🖼️ Custom Background Image]()
 
-### [- 🏗️ Flashcord Modules]()
+### [- 🏗️ Flashcord Modules](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-Modules)
 
 
 
