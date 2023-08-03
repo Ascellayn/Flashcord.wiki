@@ -14,7 +14,7 @@
 
 ## 💬 How-To Flashcord
 
-### [- 🎉 Chat Effects]()
+### [- 🎉 Chat Effects](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects)
 
 ## 🖌️ Customizing Flashcord
 
