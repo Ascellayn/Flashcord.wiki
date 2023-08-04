@@ -38,5 +38,18 @@ This is America. http://flashcord/fade-bottom
 ```
 ![](https://sirio-network.com/flashcord/wiki/chat-effects/fade-bottom.gif)
 
+## ⛈️ 4Chan Chat Effect (http://flashcord/4chan)
+```
+>be me, flashcord developper
+>don't know how to speak
+>amazingly kind person helps me out and asks for a pull request
+>do not accept it
+>push the new flashcord beta readme
+>poor guy did the spell check
+people hate me now what did i do http://flashcord/4chan
+[Image is an Attachment]
+```
+![](https://sirio-network.com/flashcord/wiki/chat-effects/green-text.png)
+
 # ⁉️ Where's the rest of the Flashcord Alpha Chat Effects?
 They were removed due to performance issues. However a Flashcord Module is available if you want them back, note that everyone you talk to needs to have the module or they will not see the effect. Check it out on the [Flashcord Modules Store](https://sirio-network.com/flashcord/store).
