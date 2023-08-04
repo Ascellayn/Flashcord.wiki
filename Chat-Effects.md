@@ -45,7 +45,7 @@ This is America. http://flashcord/fade-bottom
 >amazingly kind person helps me out and asks for a pull request
 >do not accept it
 >push the new flashcord beta readme
->poor guy did the spell check
+>poor guy did the spell check for nothing
 people hate me now what did i do http://flashcord/4chan
 [Image is an Attachment]
 ```
