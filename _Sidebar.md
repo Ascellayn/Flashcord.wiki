@@ -31,3 +31,7 @@
 ### [+ 🤷 Broken Friends Tab](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-broken-friends-tab)
 
 ### [+ 😭 Lag](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-lag)
+
+## 🧓 Flashcord Alpha
+
+## [- 🔄️ User Variables](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
