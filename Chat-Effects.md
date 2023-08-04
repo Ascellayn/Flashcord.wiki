@@ -49,7 +49,7 @@ This is America. http://flashcord/fade-bottom
 people hate me now what did i do http://flashcord/4chan
 [Image is an Attachment]
 ```
-![](https://sirio-network.com/flashcord/wiki/chat-effects/green-text.png)
+![](https://sirio-network.com/flashcord/wiki/chat-effects/4chan.png)
 
 # ⁉️ Where's the rest of the Flashcord Alpha Chat Effects?
 They were removed due to performance issues. However a Flashcord Module is available if you want them back, note that everyone you talk to needs to have the module or they will not see the effect. Check it out on the [Flashcord Modules Store](https://sirio-network.com/flashcord/store).
