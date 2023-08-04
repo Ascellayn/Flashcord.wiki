@@ -1,3 +1,8 @@
+## ℹ️ Flashcord STRONGLY RECOMMENDS Installing [OpenAsar](https://openasar.dev/) along with Replugged.
+To install OpenAsar along with Replugged, you must **Install OpenAsar BEFORE installing Replugged**.
+Flashcord recommends OpenAsar as it strongly helps with performance issues.
+
+## ⬇️ Installing Flashcord
 Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
 
 🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme.
