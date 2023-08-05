@@ -1,5 +1,4 @@
-# The wiki is severely Incomplete.
-## Calm yo balls and wait for a week or two for me to finish this.
+## ⚠️ The Flashcord Wiki is still missing certain key points such as editing variables and some modules are missing.
 
 # That's right. A Discord Theme needs a wiki.
 ## Welcome to the arch wiki- I mean the Flashcord Wiki.
