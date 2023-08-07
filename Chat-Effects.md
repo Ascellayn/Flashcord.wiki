@@ -39,7 +39,7 @@ This is America. http://flashcord/fade-bottom
 ![](https://sirio-network.com/flashcord/wiki/chat-effects/fade-bottom.gif)
 
 ## ⛈️ 4Chan Chat Effect (http://flashcord/4chan)
-⚠️ Requires the [green-text](https://github.com/lexisother/replugged-plugins/tree/master/plugins/greentext) plugin by [lexisother](https://github.com/lexisother) for the best experience. [Download it here](https://replugged.dev/store/dev.alyxia.greentext).
+⚠️ Requires the [Greentext](https://github.com/lexisother/replugged-plugins/tree/master/plugins/greentext) plugin by [lexisother](https://github.com/lexisother) for the best experience. [Download it here](https://replugged.dev/store/dev.alyxia.greentext).
 ```
 >be me, flashcord developper
 >don't know how to speak
