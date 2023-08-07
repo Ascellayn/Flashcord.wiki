@@ -54,4 +54,6 @@ This plugin is required because **otherwise, zooming into images by hovering on 
 
 - [LegalDiscordBypasses](https://github.com/Tharki-God/LegalDiscordBypasses) by [Tharki-God](https://github.com/Tharki-God) [(Click here to Install)](https://replugged.dev/install?identifier=dev.tharki.LegalDiscordBypasses)
 
+- [Greentext](https://github.com/lexisother/replugged-plugins/tree/master/plugins/greentext) by [lexisother](https://github.com/lexisother) [(Click here to Install)](https://replugged.dev/install?identifier=dev.alyxia.greentext)
+
 If you do not have Discord Nitro, this plugin is required as certain **Flashcord themes such as the Custom Background Image Theme is actually set to a Discord Nitro Theme internally** (which helps me to not make it ultra-jank to activate it), this plugin lets you activate those themes without Nitro.
