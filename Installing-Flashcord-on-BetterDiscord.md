@@ -4,18 +4,13 @@
 
 Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
 
-🛟 **Stable (STB-BD)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme. Flashcord STB-BD is a unique version of Flashcord Stable Designed specifically for BetterDiscord.
+🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme.
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.
 
-### 🛟 Installing Flashcord **Stable for BetterDiscord (STB-BD)** [NOT RECOMMENDED, at least right now]
+### 🦺 Installing Flashcord **Stable for BetterDiscord (STB)** [NOT RECOMMENDED, at least right now]
 ```
-Flashcord currently does not support BetterDiscord as it is in the process of getting Store Approved.
-Please hold and use SID while it happens.
-
-BetterDiscord's store approval process is... Rather strict.
-I have to make an entirely separate version of Flashcord just for BetterDiscord
-and it may take a while (because priorities). Consider seriously using SID.
+[Flashcord Stable is now irrelevant for now, wait until the next major STB build or use SID.]
 ```
 
 ### 🔥 Installing Flashcord **Unstable (SID)**
