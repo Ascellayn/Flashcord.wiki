@@ -15,7 +15,7 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 - Click on the "Themes" Tab
 - Paste the following line of code inside the **Themes' box**
 ```
-https://raw.githubusercontent.com/SiriusBYT/flashcord/main/src/main.css
+[Flashcord Stable is now irrelevant for now, wait until the next major STB build or use SID.]
 ```
 - Click anywhere besides the Themes' box.
 Congratulations, you have installed Flashcord Stable!
