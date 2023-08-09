@@ -18,7 +18,7 @@ Installing Stable on Replugged is the easiest thing ever! [Simply click here and
 - Click on the "QuickCSS" Tab
 - Paste the following line of code at **the very top of your QuickCSS**
 ```
-@import url("https://sirio-network.com/flashcord/fc-sndl.css");
+@import url("https://sirio-network.com/flashcord/sid.css");
 ```
 - Click the "Apply Changes" button.
 Congratulations, you have installed Flashcord SID!
