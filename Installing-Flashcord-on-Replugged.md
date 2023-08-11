@@ -9,11 +9,22 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans. **⚠️ Warning: Replugged will automatically update Flashcord SID when you open Discord.**
 
-### 🦺 Installing Flashcord **Stable (STB)**
-Installing Stable on Replugged is the easiest thing ever! [Simply click here and accept the prompt!](https://replugged.dev/install?identifier=com.sirio-network.flashcord)
-#### WARNING: Flashcord Stable is no longer available for Replugged users via the Replugged Store due to certain parts of Flashcord that were accidentally approved when in the end they weren't intended to be. As I do not want to compromise on features, Flashcord is thus no longer approved by the Replugged Team. The link to install stable thus probably no longer works.
+### 🦺 Installing Flashcord **Stable (STB)** (Add-on Method)
+Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github&id=com.sirionetwork.Flashcord-STB), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
 
-### 🔥 Installing Flashcord **Unstable (SID)**
+### 🔥 Installing Flashcord **Unstable (SID)** (Add-on Method)
+Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github&id=com.sirionetwork.Flashcord-SID), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
+
+### 🦺 Installing Flashcord **Stable (STB)** (@Import Method)
+- Open your User Settings
+- Click on the "QuickCSS" Tab
+- Paste the following line of code at **the very top of your QuickCSS**
+```
+@import url("https://sirio-network.com/flashcord/stable.css");
+```
+Installing Stable on Replugged is the easiest thing ever! [Simply click here and accept the prompt!](https://replugged.dev/install?identifier=com.sirio-network.flashcord)
+
+### 🔥 Installing Flashcord **Unstable (SID)** (@Import Method)
 - Open your User Settings
 - Click on the "QuickCSS" Tab
 - Paste the following line of code at **the very top of your QuickCSS**
@@ -23,7 +34,7 @@ Installing Stable on Replugged is the easiest thing ever! [Simply click here and
 - Click the "Apply Changes" button.
 Congratulations, you have installed Flashcord SID!
 
-### 💪 Force Updating Flashcord
+### 💪 Force Updating Flashcord for the @Import Method
 Sometimes when something horribly goes wrong after an update, a Hotfix (HF) update will happen, however Replugged doesn't always update immediately Flashcord in those cases.
 
 - Open your User Settings
