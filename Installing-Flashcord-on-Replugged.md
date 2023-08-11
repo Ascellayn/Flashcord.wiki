@@ -13,6 +13,8 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github?id=com.sirio-network.Flashcord-STB), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
 
 ### 🔥 Installing Flashcord **Unstable (SID)** (Add-on Method)
+**Note: it is better to use the @import method.**
+
 Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github?id=com.sirio-network.Flashcord-SID), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
 
 ### 🦺 Installing Flashcord **Stable (STB)** (@Import Method)
