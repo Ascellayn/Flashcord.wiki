@@ -15,7 +15,7 @@ Thanks to the magic of Replugged, you just have to click [here](https://replugge
 ### 🔥 Installing Flashcord **Unstable (SID)** (Add-on Method)
 **Note: it is better to use the @import method.**
 
-Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/com.sirio-network.Flashcord-SID&source=github, your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
+Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/com.sirio-network.Flashcord-SID&source=github), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
 
 ### 🦺 Installing Flashcord **Stable (STB)** (@Import Method)
 - Open your User Settings
