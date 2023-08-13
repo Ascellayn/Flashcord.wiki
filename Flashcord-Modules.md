@@ -185,25 +185,31 @@ Theses modules are responsible for emoji's jumbo-fication if that's even a word.
 Adds a shadow being emojis, attachments and etc.
 
 🛠️ Flashcord Module Modification: Impossible to modify using the modules system, is in reality just a variable.
-#### Default Value: [1px]
+
 🎯 ""Module"" Location: "3-MGM_01-ChatIn.css"
-![](https://sirio-network.com/flashcord/wiki/modules/shadomage.png)
+| Default Value: [1px] |
+|-|
+| ![](https://sirio-network.com/flashcord/wiki/modules/shadomage.png) |
 
 
 ### "--Flashcord-Stimogi" Modules
 Theses modules are responsible for the emoji, stickers and gif search being bigger.
 
 🛠️ Flashcord Module Modification: Recommended to **NOT Inject** into existing modules.
-#### "FC-Stimogi" (Default)
+
 🎯 Module Location: "3-MGM_01-ChatIn.css"
-![](https://sirio-network.com/flashcord/wiki/modules/stimoji.gif)
+| "FC-Stimogi" (Default) |
+|-|
+| ![](https://sirio-network.com/flashcord/wiki/modules/stimogi.gif) |
 
 
 ### "--Flashcord-Focus" Modules
 Theses modules are responsible for the blurring of the background to make things stand out.
 
 🛠️ Flashcord Module Modification: Recommended to **NOT Inject** into existing modules.
-#### "FC-Focus" (Default)
+
 🎯 Module Location: "3-MGM_01-ChatIn.css"
-![](https://sirio-network.com/flashcord/wiki/modules/focusblur.gif)
+| "FC-Focus" (Default) |
+|-|
+| ![](https://sirio-network.com/flashcord/wiki/modules/focusblur-c.gif) |
 
