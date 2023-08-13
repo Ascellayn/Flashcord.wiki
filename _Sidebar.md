@@ -16,6 +16,8 @@
 
 ### [- 🎉 Chat Effects](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects)
 
+### [- 🐞 Reporting Bugs](https://github.com/SiriusBYT/flashcord/wiki/Reporting-Bugs)
+
 ## 🖌️ Customizing Flashcord
 
 ### [- 🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables)
