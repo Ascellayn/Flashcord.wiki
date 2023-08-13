@@ -1,6 +1,6 @@
-# Please remember...
-## Flashcord doesn't fully support BetterDiscord as of right now, it will in the future. But not right now.
-### [Please consider using Replugged if possible.](https://replugged.dev/)
+# WARNING: There are reports of severe performance issues when using Flashcord on BetterDiscord.
+## [Please use Replugged](https://replugged.dev/) or [use Vencord](https://vencord.dev/).
+Using Flashcord on BetterDiscord should only be **used as a last resort** if there is an extremely specific plugin that's missing for you.
 
 Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
 
@@ -8,17 +8,22 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.
 
-### 🦺 Installing Flashcord **Stable for BetterDiscord (STB)** [NOT RECOMMENDED, at least right now]
+### 🦺 Installing Flashcord **Stable (STB)**
+- Open your User Settings
+- Click on the "QuickCSS" Tab
+- Paste the following line of code at the **very top of your QuickCSS**
 ```
-[Flashcord Stable is now irrelevant for now, wait until the next major STB build or use SID.]
+https://sirio-network.com/flashcord/stable.css
 ```
+- Click the "Save" (💾 Floppy Disk) and then the "Update" (🔄️) button.
+Congratulations, you have installed Flashcord SID!
 
 ### 🔥 Installing Flashcord **Unstable (SID)**
 - Open your User Settings
 - Click on the "QuickCSS" Tab
 - Paste the following line of code at the **very top of your QuickCSS**
 ```
-https://sirio-network.com/flashcord/fc-sndl.css
+https://sirio-network.com/flashcord/sid.css
 ```
 - Click the "Save" (💾 Floppy Disk) and then the "Update" (🔄️) button.
 Congratulations, you have installed Flashcord SID!
@@ -39,7 +44,6 @@ Flashcord SID should now be updated no matter what. If you are still unable to u
 Flashcord was built around the "Channel Emojis" Experiment, it is **HEAVILY recommended** to enable it.
 ```
 There are no easy ways to Enable Discord Experiments.
-You are on your own. Good luck new blood.
 If it's too hard to do it, use another client.
 
 One of our Closed Alpha folks recommend using the following NON-STORE plugin.
@@ -58,3 +62,5 @@ This plugin is required because **otherwise, zooming into images by hovering on 
 - ⚠️ No BetterDiscord Alternative for [LegalDiscordBypasses](https://github.com/Tharki-God/LegalDiscordBypasses) by [Tharki-God](https://github.com/Tharki-God) currently exists for BetterDiscord (that is in the BD Store).
 
 If you do not have Discord Nitro, this plugin is required as certain **Flashcord themes such as the Custom Background Image Theme is actually set to a Discord Nitro Theme internally** (which helps me to not make it ultra-jank to activate it), this plugin lets you activate those themes without Nitro. As this plugin does not exist for BetterDiscord as far as I am aware on the store, unfortunately you will need Discord Nitro to activate the Custom Background Image Theme of Flashcord.
+
+## Next Step: [🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables)
