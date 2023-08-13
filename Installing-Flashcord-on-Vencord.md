@@ -13,19 +13,21 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 ### 🦺 Installing Flashcord **Stable (STB)**
 - Open your User Settings
 - Click on the "Themes" Tab
+- Click on the "Online Themes" Tab
 - Paste the following line of code inside the **Themes' box**
 ```
-[Flashcord Stable is now irrelevant for now, wait until the next major STB build or use SID.]
+https://sirio-network.com/flashcord/stable.css
 ```
 - Click anywhere besides the Themes' box.
 Congratulations, you have installed Flashcord Stable!
 
 ### 🔥 Installing Flashcord **Unstable (SID)**
 - Open your User Settings
+- Click on the "Online Themes" Tab
 - Click on the "Themes" Tab
 - Paste the following line of code inside the **Themes' box**
 ```
-https://sirio-network.com/flashcord/fc-sndl.css
+https://sirio-network.com/flashcord/sid.css
 ```
 - Click anywhere besides the Themes' box.
 Congratulations, you have installed Flashcord SID!
@@ -33,6 +35,7 @@ Congratulations, you have installed Flashcord SID!
 ### 💪 Force Updating Flashcord
 - Open your User Settings
 - Click on the "Themes" Tab
+- Click on the "Online Themes" Tab
 - **Cut everything** inside your Themes' box and **paste it back in**.
 
 This should force update Flashcord. If not, please ask for support in the [SGN Discord Server](https://discord.gg/z93kHwGuZt).
@@ -58,5 +61,9 @@ This plugin is required because **otherwise, zooming into images by hovering on 
 - FakeNitro
 
 If you do not have Discord Nitro, this plugin is required as certain **Flashcord themes such as the Custom Background Image Theme is actually set to a Discord Nitro Theme internally** (which helps me to not make it ultra-jank to activate it), this plugin lets you activate those themes without Nitro.
+
+- ⚠️ No Vencord Alternative for [Greentext](https://github.com/lexisother/replugged-plugins/tree/master/plugins/greentext) by [lexisother](https://github.com/lexisother) currently exists for Vencord.
+
+The [4Chan Chat Effect](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects#%EF%B8%8F-4chan-chat-effect-httpflashcord4chan) works better with this plugin as it automatically enables itself if a message contains Green Text. Since there are no alternatives, the chat effect will not be automatically triggered if there is greentext, and said greentext will not appear at all.
 
 ## Next Step: [🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables)
