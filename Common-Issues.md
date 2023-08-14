@@ -34,6 +34,7 @@ In other words, your PC cannot run Crysis nor Flashcord.
 
 ## ⚠️ Disabling Warnings
 ⚠️ WARNING: This is a warning and you MUST KNOW ABOUT IT MUHAHAHAHA-
+
 Add this to your QuickCSS below your @import line if you are using Flashcord with said method.
 ```
 :root {
