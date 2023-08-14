@@ -8,7 +8,7 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 
 | Platform     | 🔌 Replugged             | ✨Vencord                                        | 🩹 BetterDiscord                                  |
 |:-------------|:--------------------------|:-------------------------------------------------|:-------------------------------------------------|
-| 🪟 Windows   | ✅ Perfect Compatibility | ⚠️ Missing Plugins, some compatible, seems fine | ⚠️ Missing & Incompatible Plugins, seems fine    |
+| 🪟 Windows   | ✅ Perfect Compatibility | ⚠️ Missing Plugins, some compatible, seems fine | 🔥 Missing & Incompatible Plugins, Weird Issues and Reports of Major performance issues on High-End Systems    |
 | 🍎 MacOS     | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ❓Unknown Compatibility                          |
 | 🐧 GNU/Linux | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ⚠️ Missing & Incompatible Plugins + Weird Issues |
 
