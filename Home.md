@@ -15,7 +15,9 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 ### Flashcord is currently in Beta. The next major Flashcord Version will be "Gamma", set to release near 2024.
 🦺 Flashcord Stable: [bSTB-230811] | 🌐 Root Code Base: bSID-230809
 
-🔥 Flashcord SID: [bSID-230809] | **24 Days without an Emergency Hotfix Update.**
+🔥 Flashcord SID: [bSID-230809]
+
+ℹ️ I'm on a break! No Flashcord updates are planned until the 21st of August.
 
 ## Want to extend your Flashcord Experience? Consider looking at [The Flashcord Module Store](https://sirio-network.com/flashcord/store)!
 Notice: The store isn't finished.
