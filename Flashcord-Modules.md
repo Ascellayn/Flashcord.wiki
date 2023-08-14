@@ -9,7 +9,7 @@ This is an example of changing the "Control Panel" module from PopUp to Fullscre
 ```
 
 ## ❤️‍🔥 FlashCore Modules
-The primary modules of Flashcord, home to the Main UI Overhauls. **⚠️ It isn't recommended to modify theses modules.**
+The primary modules of Flashcord, home to the Main UI Overhauls. **⚠️ It isn't recommended generally to modify theses modules.**
 
 
 ### "--FlashCore-MGM-Control" Modules
