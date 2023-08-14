@@ -31,3 +31,12 @@ The modules you may want to disable are:
 If after all of this Flashcord is still literally unsuable, you should seriously upgrade your Pentium 4 CPU or something. And be happy that Flashcord no longer performs like ["Flashcord Legacy"](https://github.com/SiriusBYT/flashcord-legacy).
 
 In other words, your PC cannot run Crysis nor Flashcord.
+
+## ⚠️ Disabling Warnings
+⚠️ WARNING: This is a warning and you MUST KNOW ABOUT IT MUHAHAHAHA-
+Add this to your QuickCSS below your @import line if you are using Flashcord with said method.
+```
+:root {
+    --Flashcord-Warnings: FC-VOID;
+}
+```
