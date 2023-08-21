@@ -36,6 +36,6 @@
 
 ## 🧓 Old Documentation
 
-## [- 💾 Flashcord Archive](https://sirio-network.com/flashcord/archive/)
+### [- 💾 Flashcord Archive](https://sirio-network.com/flashcord/archive/)
 
-## [- 🔄️ User Variables (Alpha)](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
+### [- 🔄️ User Variables (Alpha)](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
