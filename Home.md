@@ -17,8 +17,6 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 
 🔥 Flashcord SID: [bSID-230809]
 
-ℹ️ I'm on a break! No Flashcord updates are planned until the 21st of August.
-
 ## Want to extend your Flashcord Experience? Consider looking at [The Flashcord Module Store](https://sirio-network.com/flashcord/store)!
 Notice: The store isn't finished.
 
