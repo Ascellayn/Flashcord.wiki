@@ -34,6 +34,8 @@
 
 ### [+ 😭 Lag](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-lag)
 
-## 🧓 Flashcord Alpha
+## 🧓 Old Documentation
 
-## [- 🔄️ User Variables](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
+## [- 💾 Flashcord Archive](https://sirio-network.com/flashcord/archive/)
+
+## [- 🔄️ User Variables (Alpha)](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
