@@ -75,4 +75,4 @@ If you do not have Discord Nitro, this plugin is required as certain **Flashcord
 
 The [4Chan Chat Effect](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects#%EF%B8%8F-4chan-chat-effect-httpflashcord4chan) works better with this plugin as it automatically enables itself if a message contains Green Text.
 
-## Next Step: [🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables)
+## Next Step: [🎉 Chat Effects](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects)
