@@ -63,4 +63,4 @@ This plugin is required because **otherwise, zooming into images by hovering on 
 
 If you do not have Discord Nitro, this plugin is required as certain **Flashcord themes such as the Custom Background Image Theme is actually set to a Discord Nitro Theme internally** (which helps me to not make it ultra-jank to activate it), this plugin lets you activate those themes without Nitro. As this plugin does not exist for BetterDiscord as far as I am aware on the store, unfortunately you will need Discord Nitro to activate the Custom Background Image Theme of Flashcord.
 
-## Next Step: [🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables)
+## Next Step: [🎉 Chat Effects](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects)
