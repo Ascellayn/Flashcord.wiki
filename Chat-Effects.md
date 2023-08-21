@@ -63,3 +63,5 @@ you're fr*nch too the hell you talking about bud
 
 # ⁉️ Where's the rest of the Flashcord Alpha Chat Effects?
 They were removed due to performance issues. However a Flashcord Module is available if you want them back, note that everyone you talk to needs to have the module or they will not see the effect. Check it out on the [Flashcord Modules Store](https://sirio-network.com/flashcord/store).
+
+## Next Step: [🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables), or if you're in a hurry, [🖼️ Custom Background Image](https://github.com/SiriusBYT/flashcord/wiki/Variables#%EF%B8%8F-custom-background-image)
