@@ -9,16 +9,6 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans. **⚠️ Warning: Replugged will automatically update Flashcord SID when you open Discord.**
 
-### 🦺 Installing Flashcord **Stable (STB)** (Add-on Method)
-Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/com.sirio-network.Flashcord-STB&source=github), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
-
-*Note: this may not work at all because I'm stupid. Use the import method if it doesn't work.*
-
-### 🔥 Installing Flashcord **Unstable (SID)** (Add-on Method)
-**Note: it is better to use the @import method.**
-
-Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
-
 ### 🦺 Installing Flashcord **Stable (STB)** (@Import Method)
 - Open your User Settings
 - Click on the "QuickCSS" Tab
@@ -74,5 +64,17 @@ If you do not have Discord Nitro, this plugin is required as certain **Flashcord
 - [Greentext](https://github.com/lexisother/replugged-plugins/tree/master/plugins/greentext) by [lexisother](https://github.com/lexisother) [(Click here to Install)](https://replugged.dev/install?identifier=dev.alyxia.greentext)
 
 The [4Chan Chat Effect](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects#%EF%B8%8F-4chan-chat-effect-httpflashcord4chan) works better with this plugin as it automatically enables itself if a message contains Green Text.
+
+# Deprecated Methods of Installing Flashcord (Addon Method)
+
+### 🦺 Installing Flashcord **Stable (STB)** (Add-on Method)
+Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/com.sirio-network.Flashcord-STB&source=github), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
+
+*Note: this may not work at all because I'm stupid. Use the import method if it doesn't work.*
+
+### 🔥 Installing Flashcord **Unstable (SID)** (Add-on Method)
+**Note: it is better to use the @import method.**
+
+Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
 
 ## Next Step: [🎉 Chat Effects](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects)
