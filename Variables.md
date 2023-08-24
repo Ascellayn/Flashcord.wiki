@@ -78,3 +78,6 @@ TBD
 
 ### 👻 Transparent Mode
 TBD
+
+
+## Next Step: [🏗️ Flashcord Modules](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-Modules)
