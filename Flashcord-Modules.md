@@ -214,3 +214,4 @@ Theses modules are responsible for the blurring of the background to make things
 |-|
 | ![](https://sirio-network.com/flashcord/wiki/modules/focusblur-c.gif) |
 
+## Next Step: [🧨 Common Issues](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues)
