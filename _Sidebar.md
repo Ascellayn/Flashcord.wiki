@@ -12,11 +12,13 @@
 
 ### [- ☎️ Android](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Android)
 
+
 ## 💬 How-To Flashcord
 
 ### [- 🎉 Chat Effects](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects)
 
 ### [- 🐞 Reporting Bugs](https://github.com/SiriusBYT/flashcord/wiki/Reporting-Bugs)
+
 
 ## 🖌️ Customizing Flashcord
 
@@ -27,15 +29,27 @@
 ### [- 🏗️ Flashcord Modules](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-Modules)
 
 
-
 ## [🧨 Common Issues](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-common-issues)
 
 ### [+ 🤷 Broken Friends Tab](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-broken-friends-tab)
 
 ### [+ 😭 Lag](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-lag)
 
+## 🖥️ Developer Zone
+
+### [- ⛔ Contributing to Flashcord](https://github.com/SiriusBYT/flashcord/wiki/Contributing-to-Flashcord)
+
+### [- 🚧 The Flashcord Module Template](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Module-Template)
+
+### [- 🛒 The Flashcord Modules Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Modules-Store)
+
 ## 🧓 Old Documentation
 
 ### [- 💾 Flashcord Archive](https://sirio-network.com/flashcord/archive/)
 
 ### [- 🔄️ User Variables (Alpha)](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
+
+
+
+
+##### [- 🧔‍♂️ How to be a Gigachad](https://github.com/SiriusBYT/flashcord/wiki/How-to-be-a-Gigachad)
