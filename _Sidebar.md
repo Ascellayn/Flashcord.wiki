@@ -49,7 +49,7 @@
 
 ### [- 🔄️ User Variables (Alpha)](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
 
-
+### [- 💥 Flashcord Legacy](https://github.com/SiriusBYT/flashcord-legacy)
 
 
 ##### [- 🧔‍♂️ How to be a Gigachad](https://github.com/SiriusBYT/flashcord/wiki/How-to-be-a-Gigachad)
