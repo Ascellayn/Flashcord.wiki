@@ -8,9 +8,9 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 
 | Platform     | 🔌 Replugged             | ✨Vencord                                        | 🩹 BetterDiscord                                  |
 |:-------------|:--------------------------|:-------------------------------------------------|:-------------------------------------------------|
-| 🪟 Windows   | ✅ Perfect Compatibility | ⚠️ Missing Plugins, some compatible, seems fine | 🔥 Missing & Incompatible Plugins, Weird Issues and **Reports of Major Performance Issues** on High-End Systems    |
+| 🪟 Windows   | ✅ Perfect Compatibility | ⛔ Missing critical plugin: ThemeHooker; otherwise is fine | ⛔ Missing critical plugin: ThemeHooker; Weird Issues and **Reports of Major Performance Issues** on High-End Systems    |
 | 🍎 MacOS     | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ❓Unknown Compatibility                          |
-| 🐧 GNU/Linux | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ⚠️ Missing & Incompatible Plugins + Weird Issues |
+| 🐧 GNU/Linux | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ⛔ Missing critical plugin: ThemeHooker; + Weird Issues |
 
 ### Flashcord is currently in Beta. The next major Flashcord Version will be "Gamma", set to release near 2024.
 🦺 Flashcord Stable: [bSTB-230811] | 🌐 Root Code Base: bSID-230809
