@@ -53,6 +53,11 @@ Congratulations! You now have the required minimum for a good Flashcord Experien
 
 ### 💉 Required Plugins
 Thanks to the help of certain developers, Flashcord can work much better thanks to them! The following plugins are required:
+
+- [ThemeHooker](https://github.com/SiriusBYT/ThemeHooker) by [SiriusBYT](https://github.com/SiriusBYT) [(Click here to Install)](https://replugged.dev/install?identifier=SiriusBYT/ThemeHooker&source=github)
+
+This plugin is an absolute necessity if you're considering to use Advanced Themes such as Iridescent Mode Light/Dark or Transparent Mode.
+
 - [Magnificent](https://github.com/Socketlike/Magnificent) by [Socketlike](https://github.com/Socketlike) [(Click here to Install)](https://replugged.dev/install?identifier=lib.evelyn.Magnificent)
 
 This plugin is required because **otherwise, zooming into images by hovering on them will be extremely blurry**, having this plugin prevents you from thus having to take a trip back to your web browser to see small images.
