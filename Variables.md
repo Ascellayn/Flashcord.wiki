@@ -85,8 +85,8 @@ Any image that can be opened in a web browser should work, this means that yes, 
     --Flashcord-CBM_Light-Image: url("https://sirio-network.com/flashcord/bgr-test.jpg"); /* Light Mode */
     --Flashcord-CBM_Dark-Image: url("https://sirio-network.com/flashcord/hypernner.jpg"); /* Dark Mode */
 /* By default, the brightness value is 0.5 which is half as bright. Feel free to edit the brightness and blur values. */
-    --Flashcord-CBM_Light-Filter: blur(8px) brightness(1); /* Light Mode */
-    --Flashcord-CBM_Dark-Filter: blur(16px) brightness(0.5); /* Dark Mode */
+    --Flashcord-CBM_Filter-Light: blur(8px) brightness(1); /* Light Mode */
+    --Flashcord-CBM_Filter-Dark: blur(16px) brightness(0.5); /* Dark Mode */
 ```
 
 ### 🌈 Iridescent Mode (HIGH-END SYSTEMS ONLY)
