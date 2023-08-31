@@ -70,16 +70,9 @@ If you do not have Discord Nitro, this plugin is required as certain **Flashcord
 
 The [4Chan Chat Effect](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects#%EF%B8%8F-4chan-chat-effect-httpflashcord4chan) works better with this plugin as it automatically enables itself if a message contains Green Text.
 
-# Deprecated Methods of Installing Flashcord (Addon Method)
+# What happened to the Addon-Style installation method?
+Simply put, I cannot be bothered anymore to update Flashcord for the Replugged Store, at least for both the SID and STB branch. The Replugged Theme does not care about Flashcord anymore, I'm pretty sure they hate it even. It's not worth me fighting over getting into the Replugged Store.
 
-### 🦺 Installing Flashcord **Stable (STB)** (Add-on Method)
-Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/com.sirio-network.Flashcord-STB&source=github), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
-
-*Note: this may not work at all because I'm stupid. Use the import method if it doesn't work.*
-
-### 🔥 Installing Flashcord **Unstable (SID)** (Add-on Method)
-**Note: it is better to use the @import method.**
-
-Thanks to the magic of Replugged, you just have to click [here](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github), your web browser will then communicate with your Replugged client to install it, **ignore the warnings about it not being verified by the Replugged Theme**, Flashcord is so damn complex that it doesn't make the Replugged Team happy.
+I've been now working on my own ["store"](https://sirio-network.com/flashcord/store) which allows way more things than they do, albeit while it is sketchy, my store now has plugins that have not been approved to their store. If you're a plugin developer and can't post your plugin to the Replugged store, feel free to contact me and I'll put yours on my own store.
 
 ## Next Step: [🎉 Chat Effects](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects)
