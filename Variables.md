@@ -58,6 +58,15 @@ enabled that are meant to not have rounded corners.
     --Flashcord-Border_Radius: 25px;
 ```
 
+## 🎨 Color Variables 
+These are a VERY work in progress and only affect a very small part of Flashcord right now.
+```
+/* Theses accent colors are mainly used in Iridescent Mode */
+--Flashcolord-Light_Accent: rgba(0,155,255,0.5);
+--Flashcolord-Dark_Accent: rgba(255,55,0,0.5);
+```
+
+
 ## 🌅 Theme Specific Variables
 These variables are responsable for modifying specific elements of the advanced Flashcord themes such as Custom Background Mode, Iridescent Light/Dark Mode (also called Bloat Mode) and Transparent Mode. 
 
@@ -73,6 +82,9 @@ Any image that can be opened in a web browser should work, this means that yes, 
 /* By default, the brightness value is 0.5 which is half as bright. Feel free to edit the brightness and blur values. */
     --Flashcord-CBM_Light-Filter: blur(8px) brightness(1); /* Light Mode */
     --Flashcord-CBM_Dark-Filter: blur(16px) brightness(0.5); /* Dark Mode */
+/* These are the colors used for the background of certain pop-up menus. */
+    --Flashcolord-CBM_Light-Floating: rgba(255,255,255,0.5);
+    --Flashcolord-CBM_Dark-Floating: rgba(0,0,0,0.5);
 ```
 
 ### 🖼️ Custom Background Mode
@@ -91,5 +103,40 @@ TBD
 ### 👻 Transparent Mode (ThemeHooker)
 TBD
 
+## 🍉 Secondary Variables
+TBD
+
+## 🤡 funi variables
+You aren't supposed to edit those. But you can.
+
+No support is guaranteed if you edit these.
+```
+/* Technical Flashcord Information,
+No support will be provided if you edited these
+as they greatly help with troubleshooting. */
+  --Flashcord-Branch: "Flashcord Beta";
+  --Flashcord-Channel: "bSID";
+  --Flashcord-Version: "230831";
+
+/* Debug Information,
+No support will be provided if you edited these
+as they greatly help with troubleshooting. */
+  --FlashCore-Client
+  --FlashCore-OS
+  --FlashCore-Theme
+  --FlashCore-Discord_Branch
+  --FlashCore-Import_Method
+
+
+/* Splash Text Information,
+These are used to show the small yellow text
+inside the "Control" Module. */
+  --Flashcord-Splash: "screw replugged store \A we have chinese knockoff";
+  --Flashcord-SplashSca: 0.9;
+  --Flashcord-SplashTrX: 0px;
+  --Flashcord-SplashTrY: 0px;
+  --Flashcord-SplashMAR: 40px;
+
+```
 
 ## Next Step: [🏗️ Flashcord Modules](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-Modules)
