@@ -189,7 +189,7 @@ Theses modules are responsible for the User Profile Modal Overhaul.
 🎯 Module Location: "3-MGM_02-OTUI_Base.css"
 | "FC-FlexGrid" (Default) |
 |-|
-| ![](https://sirio-network.com/flashcord/wiki/modules/flexgrid-friends.gif) |
+| ![](https://sirio-network.com/flashcord/wiki/modules/flexgrid-friends.png) |
 
 ℹ️ Notice about "FlashCore-Friends": Due to Discord's way of loading the Friends Tab (Lazy Loading), if you have too many friends, this tab may absolutely shit its pants so bad you'll be wondering if Discord is about to go to the Backrooms. If you are having this problem, set the variable to something that doesn't exist such as "FC-VOID".
 
