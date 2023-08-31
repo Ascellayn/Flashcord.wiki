@@ -201,11 +201,11 @@ Theses modules are responsible for the User Profile Modal Overhaul.
 🎯 Module Location: "3-MGM_02-OTUI_Pop.css"
 | "FC-UPMO" (Default) |
 |-|
-| ![](https://sirio-network.com/flashcord/wiki/modules/upmo.gif) |
+| ![](https://sirio-network.com/flashcord/wiki/modules/upmo.png) |
 
 
 ### "--FlashCore-UPRAL" Modules
-Theses modules are responsible for the larger and wider quick role additgion list.
+Theses modules are responsible for the larger and wider quick role addition list.
 
 🛠️ Flashcord Module Modification: Recommended to **NOT Inject** into existing modules.
 
