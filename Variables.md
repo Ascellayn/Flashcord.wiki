@@ -64,7 +64,7 @@ These variables are responsable for modifying specific elements of the advanced 
 ### 🖼️ Custom Background Mode
 ⚠️ Due to limitations, the "ChatSlide" Module will be a lot more laggy than on basic themes. Refer to the Flashcord Modules section of the wiki for more information.
 
-NOTICE: Theses variables are completely broken if you are using ThemeHooker, Flashcord is in the middle of transitioning to using the ThemeHooker plugins. Check the variables below this section to use CBM mode with ThemeHooker.
+**NOTICE: Theses variables are completely broken if you are using ThemeHooker, Flashcord is in the middle of transitioning to using the ThemeHooker plugins. Check the variables below this section to use CBM mode with ThemeHooker.**
 
 The Custom Background Mode is an advanced theme that lets you choose any background image you want, the following variables lets you change the image and also edit how blurry and dark it is. To edit the default background and the filter you must add this at the end of your QuickCSS:
 ```
