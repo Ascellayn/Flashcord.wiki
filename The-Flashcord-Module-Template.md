@@ -1,1 +1,37 @@
-# TBD
+# Making a Flashcord Module
+TBD
+
+## The location of the Module's CSS
+TBD
+
+
+## What to do and not do
+TBD
+
+### Making a simple Configuration Module
+TBD
+
+### Making a Content Adding Module
+TBD
+
+# Preparing your Module/Plugin for the Flashcord Store
+TBD
+
+## Understanding the "Embed" and the Store Page
+TBD
+
+## Correctly naming your Module
+TBD
+
+## Customizing your Module/Plugin's Store Page
+### Modifying the Template for a Flashcord Module
+TBD
+
+### Modifying the Template for a Replugged Plugin
+TBD
+
+### Modifying embed.html
+TBD
+
+
+## Next Step: [🛒 The Flashcord Modules Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Modules-Store)
