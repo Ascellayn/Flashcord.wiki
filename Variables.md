@@ -89,10 +89,10 @@ Any image that can be opened in a web browser should work, this means that yes, 
     --Flashcord-CBM_Dark-Filter: blur(16px) brightness(0.5); /* Dark Mode */
 ```
 
-### 🌈 Iridescent Mode (HIGH-END SYSTEMS ONLY)
+### 🌈 Iridescent Mode (ThemeHooker) [⚠️ HIGH-END SYSTEMS ONLY]
 TBD
 
-### 👻 Transparent Mode
+### 👻 Transparent Mode (ThemeHooker)
 TBD
 
 
