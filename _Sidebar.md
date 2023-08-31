@@ -24,7 +24,7 @@
 
 ### [- 🧾 Variables](https://github.com/SiriusBYT/flashcord/wiki/Variables)
 
-#### [+ 🖼️ Custom Background Image](https://github.com/SiriusBYT/flashcord/wiki/Variables#%EF%B8%8F-custom-background-image)
+#### [+ 🖼️ Custom Background Image (ThemeHooker)](https://github.com/SiriusBYT/Flashcord/wiki/Variables#%EF%B8%8F-custom-background-mode-themehooker)
 
 ### [- 🏗️ Flashcord Modules](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-Modules)
 
