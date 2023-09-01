@@ -37,7 +37,7 @@ This section concerns the file [flashcord/store/module_name.html](https://github
 This section concerns the file [flashcord/store/module_name.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template.html)
 
 ### Modifying embed.html
-This section concerns the file [flashcord/store/module_name.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template/embed.html)
+This section concerns the file [flashcord/store/module_name/embed.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template/embed.html)
 
 
 ## Next Step: [🛒 The Flashcord Modules Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Modules-Store)
