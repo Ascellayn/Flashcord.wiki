@@ -133,4 +133,4 @@ inside the "Control" Module. */
 
 ```
 
-## Next Step: [🏗️ Flashcord Modules](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-Modules)
+## Next Step: [🏗️ Flashcord Modules](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-Modules), or if you're in a hurry: [🤷 Broken Friends Tab](https://github.com/SiriusBYT/flashcord/wiki/Common-Issues#-broken-friends-tab)
