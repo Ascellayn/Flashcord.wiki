@@ -72,7 +72,7 @@ These are a VERY work in progress and only affect a very small part of Flashcord
 ## 🌅 Theme Specific Variables
 These variables are responsable for modifying specific elements of the advanced Flashcord themes such as Custom Background Mode, Iridescent Light/Dark Mode (also called Bloat Mode) and Transparent Mode. 
 
-### 🖼️ Custom Background Mode (ThemeHooker)
+### 🖼️ Custom Background Mode
 ⚠️ Due to limitations, the "ChatSlide" Module will be a lot more laggy than on basic themes. Refer to the Flashcord Modules section of the wiki for more information.
 
 The Custom Background Mode is an advanced theme that lets you choose any background image you want, the following variables lets you change the image and also edit how blurry and dark it is. To edit the default background and the filter you must add this at the end of your QuickCSS:
@@ -84,19 +84,11 @@ Any image that can be opened in a web browser should work, this means that yes, 
 /* By default, the brightness value is 0.5 which is half as bright. Feel free to edit the brightness and blur values. */
     --Flashcord-CBM_Light-Filter: blur(8px) brightness(1); /* Light Mode */
     --Flashcord-CBM_Dark-Filter: blur(16px) brightness(0.5); /* Dark Mode */
-/* These are the colors used for the background of certain pop-up menus. */
+/* These are the colors used for the background of certain pop-up menus. 
+These variables do not work without ThemeHooker because Legacy CBM
+is using an older version of Custom Background Mode. */
     --Flashcolord-CBM_Light-Floating: rgba(255,255,255,0.5);
     --Flashcolord-CBM_Dark-Floating: rgba(0,0,0,0.5);
-```
-
-### 🖼️ Custom Background Mode
-**WARNING: Do not use theses variables with ThemeHooker, they won't work.**
-```
-/* Replace the URL with the URL of your image, the URL must be in quotes. Below is the default value.
-Any image that can be opened in a web browser should work, this means that yes, GIFs and animated PNG/WEBM will work. */
-    --Flashcord-CBM_Image: url("https://sirio-network.com/flashcord/bgr-test.jpg");
-/* By default, the brightness value is 0.5 which is half as bright. Feel free to edit the brightness and blur values. */
-    --Flashcord-CBM_Filter: blur(16px) brightness(0.5);
 ```
 
 ### 🌈 Iridescent Mode (ThemeHooker) [⚠️ HIGH-END SYSTEMS ONLY]
