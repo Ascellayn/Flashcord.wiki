@@ -17,6 +17,8 @@ Flashcord variables will always have their default value next to their respectiv
 These variables drastically change the look and feel of Flashcord when modified.
 ### 🚦Animation Control
 As the name implies, these variables control the speed of animations in Flashcord, please note that they're different from **transitions**, animations cannot be controlled by the user depending on what they're doing. An example of an animation is the fading in of certain elements.
+
+Despite what their names say, no these values are indeed not multipliers, they used to, but not anymore because it made no sense since no one knew the original values. The same can be said for Transition Variables.
 ```
 /* Flashcord Animation Control */
     --Flashcord-AnimMult-XFast: 62.5ms;
@@ -24,10 +26,10 @@ As the name implies, these variables control the speed of animations in Flashcor
     --Flashcord-AnimMult-Normal: 250ms;
     --Flashcord-AnimMult-Slow: 500ms;
     --Flashcord-AnimMult-XSlow: 1s;
-/* This globally enables or disables animations, due to the implementation though,
-it is also technically an animation multiplier ratio. (AnimSpeed * EnableAnim) 
-The reason this global toggle exists is for optimizations. However it is really 
-just a code artifact from Flashcord Alpha, it WILL be removed in future versions */
+    --Flashcord-AnimMult-XTSlow: 2s;
+    --Flashcord-AnimMult-XTXSlow: 4s;
+/* This is just a code artifact from Flashcord Alpha,
+it is only used now for extremely specific animations. */
     --Flashcord-Animations: 1;
 ```
 ### 🚥 Transition Control
