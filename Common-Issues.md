@@ -26,3 +26,5 @@ Add this to your QuickCSS below your @import line if you are using Flashcord wit
     --Flashcord-Warnings: FC-VOID;
 }
 ```
+
+## Next Step: [🐞 Reporting Bugs](https://github.com/SiriusBYT/flashcord/wiki/Reporting-Bugs)
