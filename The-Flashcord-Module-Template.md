@@ -2,6 +2,7 @@ This page of the Wiki covers how to create your own Flashcord Module or Replugge
 ### [Get the Flashcord Module Template here.](https://github.com/SiriusBYT/Flashcord-Module-Template)
 
 # Making a Flashcord Module
+If you're publishing a plugin, skip to **[Preparing your Module/Plugin for the Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Module-Template#preparing-your-moduleplugin-for-the-flashcord-store)**
 TBD
 
 ## The location of the Module's CSS
