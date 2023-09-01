@@ -15,12 +15,13 @@ You may not change the name of this file for consistency reasons.
 TBD
 
 ### Making a simple Configuration Module
-TBD
+This requires some extremely basic knowledge of the [CSS language](https://www.w3schools.com/css/default.asp).
 
 ### Making a Content Adding Module
-TBD
-
+This requires some advanced knowledge of the [CSS language](https://developer.mozilla.org/en-US/docs/Web/CSS). More importantly: the knowledge of [CSS Containers](https://developer.mozilla.org/en-US/docs/Web/CSS/container).
 # Preparing your Module/Plugin for the Flashcord Store
+This requires some extremely basic knowledge of the [HTML language](https://www.w3schools.com/html/html_intro.asp). The default CSS provided is good enough for everyone publishing to the store.
+
 TBD
 
 ## Understanding the "Embed" and the Store Page
