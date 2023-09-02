@@ -16,5 +16,7 @@ Please make a post inside the [Sirio Game Network Discord Server](https://sirio-
 
 If you need your plugin to get updated, repeat the same process but replace the "Store Request" tag with "Update Request". Well, you don't exactly need to do this because Replugged locked down the client so I can't "freeze" plugin versions. This is the whole danger of Flashcord Approved Plugins, any plugin developer can silently push an update, malicious or not, and it will reach every user who installed it.
 
+#### A workaround is in the works to fix the problem stated above.
+
 ### How verification works
 Previously Flashcord Approved plugin developers will verify your plugin to check if it is malicious, after approval, you will join them in the verification team. These verification are of course optional and you aren't forced to go help out verify if a new plugin is malicious.
