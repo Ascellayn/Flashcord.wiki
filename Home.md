@@ -1,3 +1,9 @@
+# Notice: Updates are now less frequent.
+I now have something hyper cringe called school. It sucks.
+
+What you need to know is that now Flashcord SID updates are **weekly** and STB updates are **monthly**.
+
+
 ## ⚠️ The Flashcord Wiki is still missing certain key points such as editing variables and some modules are missing.
 
 # That's right. A Discord Theme needs a wiki.
