@@ -3,6 +3,8 @@ I now have something hyper cringe called school. It sucks.
 
 What you need to know is that now Flashcord SID updates are **weekly** and STB updates are **monthly**.
 
+**UPDATE: That was supposed to be the plan, however if you haven't noticed already, it's a complete mess. I barely have time to even work on other projects such as my channel, servers and etc. Unfortunately updates are now completely random for now. I hope you can understand.**
+
 
 ## ⚠️ The Flashcord Wiki is still missing certain key points such as editing variables and some modules are missing.
 
