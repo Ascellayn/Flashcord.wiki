@@ -1,8 +1,8 @@
 This page of the Wiki covers how to create your own Flashcord Module or Replugged Plugin.
-### [Get the Flashcord Module Template here.](https://github.com/SiriusBYT/Flashcord-Module-Template)
+### [Get the Flashcord Store Template here.](https://github.com/SiriusBYT/Flashcord-Store-Template)
 
 # Making a Flashcord Module
-If you're publishing a plugin, skip to **[Preparing your Module/Plugin for the Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Module-Template#preparing-your-moduleplugin-for-the-flashcord-store)**
+If you're publishing a plugin, skip to **[Preparing your Module/Plugin for the Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store-Template#preparing-your-moduleplugin-for-the-flashcord-store)**
 
 TBD
 
@@ -41,4 +41,4 @@ This section concerns the file [flashcord/store/module_name.html](https://github
 This section concerns the file [flashcord/store/module_name/embed.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template/embed.html)
 
 
-## Next Step: [🛒 The Flashcord Modules Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Modules-Store)
+## Next Step: [🛒 The Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store)
