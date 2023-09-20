@@ -41,7 +41,7 @@
 
 ### [- 🚧 The Flashcord Store Template](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store-Template)
 
-### [- 🛒 The Flashcord Modules Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Modules-Store)
+### [- 🛒 The Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store)
 
 ## 🧓 Old Documentation
 
