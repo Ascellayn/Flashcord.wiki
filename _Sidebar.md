@@ -39,7 +39,7 @@
 
 ### [- ⛔ Contributing to Flashcord](https://github.com/SiriusBYT/flashcord/wiki/Contributing-to-Flashcord)
 
-### [- 🚧 The Flashcord Module Template](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Module-Template)
+### [- 🚧 The Flashcord Template](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store-Template)
 
 ### [- 🛒 The Flashcord Modules Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Modules-Store)
 
