@@ -12,7 +12,7 @@ What you need to know is that now Flashcord SID updates are **weekly** and STB u
 ## Welcome to the arch wiki- I mean the Flashcord Wiki.
 This wiki will guide you through on how to install Flashcord, deal with common issues some people may have, customizing Flashcord and understanding the modular system of Flashcord introduced in Beta.
 #### ⛔ This Wiki only talks about Flashcord Beta, anything about Alpha will NOT be covered on the Wiki as it is way too different from Beta.
-Please remember that Flashcord is unlike other theme, performance is second class. Flashcord is doomed to lag no matter what device you use due to its complexity.
+Please remember that Flashcord is unlike other theme, performance is second class. Flashcord is doomed to lag no matter what device you use due to its complexity. Flashcord Stable may sometimes not apply to this wiki.
 
 | Platform     | 🔌 Replugged             | ✨Vencord                                        | 🩹 BetterDiscord                                  |
 |:-------------|:--------------------------|:-------------------------------------------------|:-------------------------------------------------|
