@@ -21,9 +21,6 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 | 🐧 GNU/Linux | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ⛔ Missing critical plugin: ThemeHooker; + Weird Issues |
 
 ### Flashcord is currently in Beta. The next major Flashcord Version will be "Gamma", set to release near 2024.
-🦺 Flashcord Stable: [bSTB-230811] | 🌐 Root Code Base: bSID-230809
-
-🔥 Flashcord SID: [bSID-230830]
 
 ## Want to extend your Flashcord Experience? Consider looking at [The Flashcord Module Store](https://sirio-network.com/flashcord/store)!
 Notice: The store isn't finished.
