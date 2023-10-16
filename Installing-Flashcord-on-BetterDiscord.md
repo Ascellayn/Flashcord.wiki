@@ -1,10 +1,11 @@
 # WARNING: There are reports of severe performance issues when using Flashcord on BetterDiscord.
 ## [Please use Replugged](https://replugged.dev/) or [use Vencord](https://vencord.dev/).
+### BetterDiscord is also no longer supported by me.
 Using Flashcord on BetterDiscord should only be **used as a last resort** if there is an extremely specific plugin that's missing for you.
 
 Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
 
-🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme.
+🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme. **Please note that Stable is usually insanely out of date. The specified variables or modules in the wiki may not exist or have changed name.**
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.
 
