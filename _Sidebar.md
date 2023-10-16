@@ -8,7 +8,7 @@
 
 ### [- ✨ Vencord](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Vencord)
 
-### [- 🩹 BetterDiscord (Not Recommended)](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-BetterDiscord)
+### [- 🩹 BetterDiscord (Unsupported)](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-BetterDiscord)
 
 ### [- 📱 Enmity (iOS)](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Enmity)
 
