@@ -5,7 +5,7 @@ Flashcord recommends OpenAsar as it strongly helps with performance issues.
 ## ⬇️ Installing Flashcord
 Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
 
-🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme.
+🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme. **Please note that Stable is usually insanely out of date. The specified variables or modules in the wiki may not exist or have changed name.**
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans. **⚠️ Warning: Replugged will automatically update Flashcord SID when you open Discord.**
 
