@@ -1,12 +1,13 @@
 # Please remember...
 ## Flashcord doesn't fully support Vencord as of right now, it will in the close future. But not right now.
 ### [Please consider using Replugged if possible.](https://replugged.dev/)
+I won't stop you from using Vencord though, 80% of Flashcord works perfectly fine under Vencord.
 
 Before you can Install Flashcord, make sure to decide **which branch of Flashcord you'd like to use**. This choice is really important as you'll choose between **stability or new features**. Flashcord has two branches:
 
 **⚠️ Warning: Vencord has issues auto-updating Flashcord. Make sure to read the section about Force Updating.**
 
-🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme.
+🦺 **Stable (STB)**, which as the name implies, is a more stable and tested version of Flashcord, updates are frequent on a weekly basis. Stable is perfect for those who want a "it just works" theme. **Please note that Stable is usually insanely out of date. The specified variables or modules in the wiki may not exist or have changed name.**
 
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans.
 
