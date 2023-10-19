@@ -10,6 +10,7 @@ Before you can Install Flashcord, make sure to decide **which branch of Flashcor
 🔥 **Unstable (SID)**, is exactly what it sounds like. New code gets pushed every night, broken or not. Certain features can get added and removed a version later. SID is truly for the bleeding edge fans. **⚠️ Warning: Replugged will automatically update Flashcord SID when you open Discord.**
 
 ### 🦺 Installing Flashcord **Stable (STB)** (@Import Method)
+Notice: Stable is broken beyond recognition and is insanely out of date. I'm not planning to update it in a while due to how SID is being updated so slowly. Please use SID.
 - Open your User Settings
 - Click on the "QuickCSS" Tab
 - Paste the following line of code at **the very top of your QuickCSS**
