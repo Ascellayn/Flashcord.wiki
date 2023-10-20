@@ -16,7 +16,7 @@ Please remember that Flashcord is unlike other theme, performance is second clas
 
 | Platform     | 🔌 Replugged             | ✨Vencord                                        | 🩹 BetterDiscord                                  |
 |:-------------|:--------------------------|:-------------------------------------------------|:-------------------------------------------------|
-| 🪟 Windows   | ✅ Perfect Compatibility | ⛔ Missing critical plugin: ThemeHooker; otherwise is fine | ⛔ Missing critical plugin: ThemeHooker; Weird Issues and **Reports of Major Performance Issues** on High-End Systems    |
+| 🪟 Windows   | ✅ Perfect Compatibility | ⛔ Missing critical plugin: ThemeHooker; otherwise is fine | 💥 Missing critical plugin: ThemeHooker; Weird Issues and **Reports of Major Performance Issues** on High-End Systems. Don't use Flashcord or change your client mod.    |
 | 🍎 MacOS     | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ❓Unknown Compatibility                          |
 | 🐧 GNU/Linux | ☑️ Seems Perfectly Fine  | ❓Unknown Compatibility                         | ⛔ Missing critical plugin: ThemeHooker; + Weird Issues |
 
