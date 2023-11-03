@@ -17,7 +17,6 @@ Notice: Stable is broken beyond recognition and is insanely out of date. I'm not
 ```
 @import url("https://sirio-network.com/flashcord/stable.css");
 ```
-Installing Stable on Replugged is the easiest thing ever! [Simply click here and accept the prompt!](https://replugged.dev/install?identifier=com.sirio-network.flashcord)
 
 ### 🔥 Installing Flashcord **Unstable (SID)** (@Import Method)
 - Open your User Settings
