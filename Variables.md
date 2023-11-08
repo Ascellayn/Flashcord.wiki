@@ -37,10 +37,10 @@ This is very similar to animations, except the elements affected are those who g
 ```
 /* Flashcord Transition Control */
     --Flashcord-TransMult-XFast: 62.5ms;
-    --Flashcord-TranMult-Fast: 125ms;
-    --Flashcord-TranMult-Normal: 250ms;
-    --Flashcord-TranMult-Slow: 500ms;
-    --Flashcord-TranMult-XSlow: 1s;
+    --Flashcord-TransMult-Fast: 125ms;
+    --Flashcord-TransMult-Normal: 250ms;
+    --Flashcord-TransMult-Slow: 500ms;
+    --Flashcord-TransMult-XSlow: 1s;
 ```
 ### 👓 Blur Control
 These variables controls if you're blind or not. Okay maybe not unfortunately, Flashcord isn't a cure for vision problems (unfortunately). An example of where blur is used is when you are hovering on a focused image. **Flashcord's blurs are a major performance issue on really low-end systems, disable them by setting each variable to 0.**
@@ -111,16 +111,6 @@ as they greatly help with troubleshooting. */
   --Flashcord-Branch: "Flashcord Beta";
   --Flashcord-Channel: "bSID";
   --Flashcord-Version: "230831";
-
-/* Debug Information,
-No support will be provided if you edited these
-as they greatly help with troubleshooting. */
-  --FlashCore-Client
-  --FlashCore-OS
-  --FlashCore-Theme
-  --FlashCore-Discord_Branch
-  --FlashCore-Import_Method
-
 
 /* Splash Text Information,
 These are used to show the small yellow text
