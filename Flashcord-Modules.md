@@ -34,7 +34,7 @@ Theses modules are responsible for the "Control Panel" (User/Guild Settings)
 
 🎯 Module Location: "2-Theme_XX-XX.css"
 
-| "FC-Theme_Hooker" | "FC-ControlPanel_Full" |
+| "FC-Theme_Hooker" | "FC-AdvancedTheme-LEGACY_Custom-Background-Mode" |
 |-------------------|------------------------| 
 | If Flashcord detects that ThemeHooker is installed, then the module stated above is used. | Otherwise if it isn't detected, it defaults to the module above, which is an older version of CBM. |
 
