@@ -1,4 +1,4 @@
-# THIS PAGE IS A WORK IN PROGRESS: CERTAIN MODULES MAY BE MISSING.
+# This page will soon get replaced by the Flashcord Configurator.
 Flashcord Modules are the heart of Flashcord Beta, unlike Flashcord Alpha, Flashcord Beta is built around being **modular**, meaning you can easily modify parts of Flashcord or outright disable certain parts. This is a full list of every single Flashcord modules. If you want to disable a module, it is recommended to set the module name to "FC-VOID", any other non-existent name would work though.
 
 This is an example of changing the "Control Panel" module from PopUp to Fullscreen while also disabling entirely the chat sliding module.
