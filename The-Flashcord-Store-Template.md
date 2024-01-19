@@ -50,6 +50,8 @@ You put it [here](https://github.com/SiriusBYT/Flashcord-Store-Template/blob/mai
 ## Replugged Plugin
 Once you're done with configuring your store page with FlashCFG, you're honestly already done. Send away a ping to me at [#flashcord-modules](https://discord.com/channels/501708824990711830/1146158299247562987) on the SGN Discord server and you're good to go! (I don't know how to code plugins so expect the approval process to take significantly longer as I'm asking other people to lend a hand verifying code.)
 
+## Finishing touches
+TBD
 
 ## [Expert] Customizing your Store Page with SNDL __***MANUALLY***__
 The raw code of SNDL can be found at https://sirio-network.com/bin/SNDL-App_Base.css.
