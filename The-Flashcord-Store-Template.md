@@ -41,7 +41,7 @@ This section concerns the file [flashcord/store/module_name.html](https://github
 This section concerns the file [flashcord/store/module_name/embed.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template/embed.html)
 
 ## [For Experts] Customizing your Store Page with SNDL
-The raw code of SNDL can be found at https://sirio-network.com/bin/SNDL-App_Base.css, https://sirio-network.com/bin/SNDL-App_Keyframes.css, https://sirio-network.com/bin/SNDL-App_Light.css and https://sirio-network.com/bin/SNDL-App_Dark.css
+The raw code of SNDL can be found at https://sirio-network.com/bin/SNDL-App_Base.css and https://sirio-network.com/bin/SNDL/. You can view a preview of SNDL at https://sirio-network.com/design-language/about
 
 ### Understanding SNDL
 TBD
