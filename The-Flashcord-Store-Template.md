@@ -1,49 +1,61 @@
+# ⚠️ This page is awfully unfinished.
 This page of the Wiki covers how to create your own Flashcord Module or Replugged Plugin.
-### [Get the Flashcord Store Template here.](https://github.com/SiriusBYT/Flashcord-Store-Template)
 
-# Making a Flashcord Module
-If you're publishing a plugin, skip to **[Preparing your Module/Plugin for the Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store-Template#preparing-your-moduleplugin-for-the-flashcord-store)**
+**[Get the Flashcord Store Template here.](https://github.com/SiriusBYT/Flashcord-Store-Template)**
 
-TBD
+# The FlashConfig Python Script
+The ["FlashCFG.py"](https://github.com/SiriusBYT/Flashcord-Store-Template/blob/main/FlashCFG.py) file is what you always wanna deal with first regardless if you're publishing a Flashcord Module, Replugged Plugin or Replugged Theme. It should work with any version of Python.
 
-## The location of the Module's CSS
-The actual content of your code is in [flashcord/store/module_name/module.css](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template/module.css)
+You should only modify the following part of the script:
 
-You may not change the name of this file for consistency reasons.
+```
+# Edit the following things
+IsPlugin = False
+Name = "Epic Flashcord Module"
+Short_Description = "This module was created using the Flashcord Store Quick Config Python Script!"
+Version = "v6.9"
+License_Year = "2024"
+License = "License dz nuts"
 
-## What to do and not do
-TBD
 
-### Making a simple Configuration Module
-This requires some extremely basic knowledge of the [CSS language](https://www.w3schools.com/css/default.asp).
+GitHub_Profile = "SiriusBYT"
+GitHub_Repo = "Flashcord"
+GitHub_Contributors = "SiriusBYT"
 
-### Making a Content Adding Module
-This requires some advanced knowledge of the [CSS language](https://developer.mozilla.org/en-US/docs/Web/CSS). More importantly: the knowledge of [CSS Containers](https://developer.mozilla.org/en-US/docs/Web/CSS/container).
-# Preparing your Module/Plugin for the Flashcord Store
-This requires some extremely basic knowledge of the [HTML language](https://www.w3schools.com/html/html_intro.asp). The default CSS provided is good enough for everyone publishing to the store.
+Discord = "https://discord.gg/404"
+SNDL_Theme = "Dark"
+Embed_Color = "#FF0000"
 
-TBD
+Store_Page_Name = "module_template.html" # NO capitals! Underscores only! CANNOT HAVE "-files" AT THE END!
+Folder_Name = "module_template-files" # NO capitals! Underscores only! Must have "-files" at the end!
+Embed_FileName = "embed-banner.png" # Notice: GIFs work!
+Store_Embed_FileName = "embed-banner.png" # I would still suggest against it due to AuraCloud-E2A's limited space.
+```
 
-## Understanding the "Embed" and the Store Page
-TBD
+It should be rather obvious what each variable means, but I'll still explain some: 
+- SNDL_Theme has two options available: "Light" and "Dark", they are responsible for setting the global SNDL Theme. If this made no sense at all, have those epic screenshots which should indicate what this option does:
 
-## Correctly naming your Module
-TBD
+| SNDL-Light | SNDL-Dark |
+|:---:|:---:|
+![](https://sirio-network.com/flashcord/wiki/store-template/sndl-light.png) | ![](https://sirio-network.com/flashcord/wiki/store-template/sndl-dark.png)
 
-## Customizing your Module/Plugin's Store Page
-### Modifying the Template for a Flashcord Module
-This section concerns the file [flashcord/store/module_name.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template.html)
+SNDL-Light is recommended if you're not going to set a custom background. Otherwise SNDL-Dark would be a better choice.
 
-### Modifying the Template for a Replugged Plugin
-This section concerns the file [flashcord/store/module_name.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template.html)
+- Embed_Color changes the "Spine" color when Discord displays an embed. It is the thin colored line (or curved line) on the left of the embed.
+![](https://sirio-network.com/flashcord/wiki/store-template/embed-color.png)
 
-### Modifying embed.html
-This section concerns the file [flashcord/store/module_name/embed.html](https://github.com/SiriusBYT/Flashcord-Module-Template/blob/main/flashcord/store/module_template/embed.html)
+## Flashcord Module: Where the bloody hell do I put my CSS code?
+You put it [here](https://github.com/SiriusBYT/Flashcord-Store-Template/blob/main/flashcord/store/modules/module_template-files/main.css), you have absolute total freedom of what you want Flashcord to be with modules, it can be a **simple configuration**, **patches** (ex: making advanced themes work on Vencord) or, well, **entirely new modules** ! (Ex: new "blackout" animation, adding new features, chat effects, etc.)
 
-## [For Experts] Customizing your Store Page with SNDL
-The raw code of SNDL can be found at https://sirio-network.com/bin/SNDL-App_Base.css and https://sirio-network.com/bin/SNDL/. You can view a preview of SNDL at https://sirio-network.com/design-language/about
+## Replugged Plugin
+Once you're done with configuring your store page with FlashCFG, you're honestly already done. Send away a ping to me at [#flashcord-modules](https://discord.com/channels/501708824990711830/1146158299247562987) on the SGN Discord server and you're good to go! (I don't know how to code plugins so expect the approval process to take significantly longer as I'm asking other people to lend a hand verifying code.)
 
-### Understanding SNDL
-TBD
+
+## [Expert] Customizing your Store Page with SNDL __***MANUALLY***__
+The raw code of SNDL can be found at https://sirio-network.com/bin/SNDL-App_Base.css.
+
+You can view a preview of SNDL at https://sirio-network.com/design-language/about
+
+SNDL comes currently with **no real documentation and will remain this way for a long time**. Please note that it will seriously take you a while to understand how it works. You can absolutely create absolutely insanely good looking pages with it if you dedicate yourself to it however.
 
 ## Next Step: [🛒 The Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store)
