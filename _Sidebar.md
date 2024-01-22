@@ -45,6 +45,8 @@
 
 ### [- 🛒 The Flashcord Store](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store)
 
+### [- 🤖 The Flashstore API](https://github.com/SiriusBYT/flashcord/wiki/The-Flashstore-API)
+
 ## 🧓 Old Documentation
 
 ### [- 💾 Flashcord Archive](https://sirio-network.com/flashcord/archive/)
