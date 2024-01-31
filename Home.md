@@ -4,6 +4,7 @@
 - STB (Stable) Builds are updated **a week after SID is considered not bug anarchy** (so "a month" + a week)
 - LPM (Low-Power-Mode / for Low-End-Systems) Builds are updated at complete random, fixing major/minor bugs (it is considered complete).
 
+## Other notice: STB builds are currently dead but will come back after the next major SID update.
 
 ## ⚠️ The Flashcord Wiki is still missing certain key points such as editing variables and some modules are missing.
 
