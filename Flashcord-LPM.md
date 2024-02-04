@@ -24,4 +24,4 @@ Installing Flashcord LPM is exactly the same instructions for SID or STB. But re
 Check the sidebar and click on your corresponding Client Mod to install Flashcord.
 
 ### If you are using Replugged, click the image below.
-[<img src="https://sirio-network.com/flashcord/ressources/store/replugged.png" width="512">](https://replugged.dev/install?identifier=SiriusBYT/Flashcord&source=github)
+[<img src="https://sirio-network.com/flashcord/ressources/store/replugged.png" width="512">](https://replugged.dev/install?identifier=com.sirio-network.Flashcord-LPM)
