@@ -74,7 +74,7 @@ These plugins are not really vital, but Flashcord was built with these in mind.
 The [4Chan Chat Effect](https://github.com/SiriusBYT/flashcord/wiki/Chat-Effects#%EF%B8%8F-4chan-chat-effect-httpflashcord4chan) works better with this plugin as it automatically enables itself if a message contains Green Text.
 
 # What happened to the Addon-Style installation method?
-Simply put, I cannot be bothered anymore to update Flashcord for the Replugged Store, at least for both the SID and STB branch. The Replugged Theme does not care about Flashcord anymore, I'm pretty sure they hate it even. It's not worth me fighting over getting into the Replugged Store.
+Simply put, I cannot be bothered anymore to update Flashcord for the Replugged Store, at least for both the SID and STB branch. The Replugged Team does not care about Flashcord anymore, I'm pretty sure they hate it even. It's not worth me fighting over getting into the Replugged Store.
 
 I've been now working on my own ["store"](https://sirio-network.com/flashcord/store) which allows way more things than they do, albeit while it is sketchy, my store now has plugins that have not been approved to their store. If you're a plugin developer and can't post your plugin to the Replugged store, feel free to contact me and I'll put yours on my own store.
 
