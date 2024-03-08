@@ -1,3 +1,6 @@
+# Notice: BetterDiscord is no longer supported by Flashcord. Switch to a different client or do not use Flashcord.
+Or you know, suffer in how BetterDiscord handles themes. Especially of this size.
+
 # WARNING: There are reports of severe performance issues when using Flashcord on BetterDiscord.
 ## [Please use Replugged](https://replugged.dev/) or [use Vencord](https://vencord.dev/).
 ### BetterDiscord is also no longer supported by me.
