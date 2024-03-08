@@ -1,3 +1,6 @@
+# Notice:
+This page will soon be replaced by the interactive "Flashcord Installer" web page. It won't be as in detail as this page but it will make it easier for new client modifications users.
+
 # Please remember...
 ## Flashcord doesn't fully support Vencord as of right now, it will in the close future. But not right now.
 ### [Please consider using Replugged if possible.](https://replugged.dev/)
