@@ -1,3 +1,6 @@
+# Notice:
+This page will soon be replaced by the interactive "Flashcord Installer" web page. It won't be as in detail as this page but it will make it easier for new client modifications users.
+
 ## ℹ️ Flashcord STRONGLY RECOMMENDS Installing [OpenAsar](https://openasar.dev/) along with Replugged.
 To install OpenAsar along with Replugged, you must **Install OpenAsar BEFORE installing Replugged**.
 Flashcord recommends OpenAsar as it strongly helps with performance issues.
