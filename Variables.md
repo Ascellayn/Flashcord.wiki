@@ -1,4 +1,6 @@
 # THIS PAGE IS A WORK IN PROGRESS
+## Notice: Theses variables will change
+A vote went through and it was decided that every variables will go through a change to be more consistent. The wiki page will be updated accordingly on the update's release.
 
 # 📜 Variables
 In order to modify any Flashcord Variable, you must add this **at the end of your QuickCSS**, below is an example of how it should look like:
