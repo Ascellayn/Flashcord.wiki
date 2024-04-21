@@ -80,10 +80,11 @@ These variables are automatically used for their respective Light/Dark themes (F
     --Flashcord-Background_Dark: rgba(0,0,0,0.9);
     --Flashcord-Solid-Background_Light: white;
     --Flashcord-Solid-Background_Dark: black;
+    --Flashcord-4Chan-Background_Light: #fffeed;
+    --Flashcord-4Chan-Background_Dark: #000118;
 
     --Flashcord-Floating_Light: rgba(255,255,255,0.5);
     --Flashcord-Floating_Dark: rgba(0,0,0,0.5);
-
     --Flashcord-Heavy-Floating_Light: rgba(255,255,255,0.8);
     --Flashcord-Heavy-Floating_Dark: rgba(0,0,0,0.8);
 }
