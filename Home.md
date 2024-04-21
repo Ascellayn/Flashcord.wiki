@@ -17,3 +17,5 @@ This wiki will guide you through on how to install Flashcord, deal with common i
 The Flashcord Store will regroup official and community made extensions to Flashcord, for example, do you miss the old useless chat effects that got removed in Beta such as rainbow and spin? Well this can be brought back with modules! Are you running Vencord/BetterDiscord and want a taste of those Advanced Themes? The community has patches to make them work on your non-Replugged client mod! (well... not for now, but hopefully sooner or later, hell you can code it yourself if you want to spare and afternoon or something)
 
 Contact me on Discord if you want your module to be on the list.
+
+### Use the sidebar to browse the Wiki according to your needs.
