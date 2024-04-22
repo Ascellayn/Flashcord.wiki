@@ -62,6 +62,19 @@ Theses are random variables that still drastically changes Flashcord's looks:
     --Flashcord-Font_Monospace: "Fixedsys Excelsior";
 
     --Flashcord-UI_Border-Radius: 25px; /* This controls globally how rounded elements are */
+
+    /* If you are using the Chat_Notification-Static Module, you may change the following values to change the colors of the mention/unread circle. */
+    --Flashcord-Channel_Notification-Mention_Color: rgba(255,0,0,0.5);
+    --Flashcord-Channel_Notification-Unread_Color: rgba(0,0,255,0.5);
+
+    /* If you are using the Guild_Notification-Static Module, you may change this variable to change the color of the unread server glow. */
+    --Flashcord-Guild_Notification-Color: #0000FF;
+
+    /* If you find the Server Unread Glow to be too small or big, you may change its size with this variable. */
+    --Flashcord-Guild_Notification-Size: 4px;
+
+    /* Every single embeded image, gif, video and etc. all have a slight shadow to help with visibility, you may change the size of the shadow here. */
+    --Flashcord-Shadow_Size: 1px;
 }
 ```
 
