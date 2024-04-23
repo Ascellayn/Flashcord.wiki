@@ -1,4 +1,4 @@
-# THE WIKI IS CURRENTLY BEING UPDATED FOR THE NEXT MAJOR VERSION, NONE OF THE VARIABLES WILL WORK FOR THE CURRENTLY RELEASED BUILDS!!!
+# NONE OF THESE VARIABLES CURRENTLY WORK FOR FLASHCORD LPM AND STB!!
 
 # 📜 Variables (Non-Modules)
 In order to modify any Flashcord Variable, you must add this **at the end of your QuickCSS**, below is an example of how it should look like:
