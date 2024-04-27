@@ -4,11 +4,7 @@
 
 ## ⬇️ Installing Flashcord
 
-### [- 🔌 Replugged (Recommended)](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Replugged)
-
-### [- ✨ Vencord](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Vencord)
-
-### [- 🩹 BetterDiscord (Unsupported)](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-BetterDiscord)
+### [- 🍃 Interactive Tutorial](https://sirio-network.com/flashcord/installer)
 
 ### [- 🧠 Expert Install](https://github.com/SiriusBYT/Flashcord/wiki/%F0%9F%A7%A0-Expert-Install)
 
