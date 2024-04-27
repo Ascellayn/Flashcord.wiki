@@ -1,3 +1,0 @@
-In a perfect world, Flashcord would simply be able to work on iOS Devices. Unfortunately... Only the minimalist colors of Flashcord can only be ported due to many severe limitations. Yes. This is as cringe as it sounds.
-#### I'm really sad to tell you that as of right now, Flashcord is not supported on iOS devices...
-# For now.
