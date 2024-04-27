@@ -10,9 +10,7 @@
 
 ### [- 🩹 BetterDiscord (Unsupported)](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-BetterDiscord)
 
-### [- 📱 Enmity (iOS)](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Enmity)
-
-### [- ☎️ Android](https://github.com/SiriusBYT/flashcord/wiki/Installing-Flashcord-on-Android)
+### [- 🧠 Expert Install](https://github.com/SiriusBYT/Flashcord/wiki/%F0%9F%A7%A0-Expert-Install)
 
 
 ## 💬 How-To Flashcord
