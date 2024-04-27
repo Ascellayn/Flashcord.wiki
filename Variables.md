@@ -1,5 +1,3 @@
-# NONE OF THESE VARIABLES CURRENTLY WORK FOR FLASHCORD LPM AND STB!!
-
 # 📜 Variables (Non-Modules)
 In order to modify any Flashcord Variable, you must add this **at the end of your QuickCSS**, below is an example of how it should look like:
 ```
