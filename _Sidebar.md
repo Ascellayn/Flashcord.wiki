@@ -1,7 +1,3 @@
-# 📸 The Flashcord Wiki
-
-### [- 🐌 Flashcord LPM](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-LPM)
-
 ## ⬇️ Installing Flashcord
 
 ### [- 🍃 Interactive Tutorial](https://sirio-network.com/flashcord/installer)
@@ -44,6 +40,8 @@
 ## 🧓 Old Documentation
 
 ### [- 💾 Flashcord Archive](https://sirio-network.com/flashcord/archive/)
+
+### [- 🐌 Flashcord LPM](https://github.com/SiriusBYT/flashcord/wiki/Flashcord-LPM)
 
 ### [- 🔄️ User Variables (Alpha)](https://github.com/SiriusBYT/flashcord/wiki/%5BALPHA%5D-Variables)
 
