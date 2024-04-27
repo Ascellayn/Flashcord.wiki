@@ -1,10 +1,11 @@
 # This page compiles the old pages of how to install Flashcord into one singular page
 The **Flashcord Installer replaced all of those pages**, but is technically slower than this fat page. If you want a more straight forward tutorial, you've clicked on the right place.
-[🔌 Replugged Instructions](https://github.com/SiriusBYT/flashcord/wiki/_new#-replugged-instructions)
 
-[✨ Vencord Instructions](https://github.com/SiriusBYT/flashcord/wiki/_new#-vencord-instructions)
+[🔌 Replugged Instructions](https://github.com/SiriusBYT/Flashcord/wiki/%F0%9F%A7%A0-Expert-Install#-replugged-instructions)
 
-[🩹 BetterDiscord Instructions](https://github.com/SiriusBYT/flashcord/wiki/_new#-betterdiscord-instructions)
+[✨ Vencord Instructions](https://github.com/SiriusBYT/Flashcord/wiki/%F0%9F%A7%A0-Expert-Install/_edit#-vencord-instructions)
+
+[🩹 BetterDiscord Instructions](https://github.com/SiriusBYT/Flashcord/wiki/%F0%9F%A7%A0-Expert-Install/_edit#-betterdiscord-instructions)
 
 <br>
 
