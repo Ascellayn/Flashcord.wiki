@@ -15,4 +15,4 @@ http://flashcord/debug <- Make sure to add this and then screenshot its output.
 
 And yes, don't worry, I will not jump at you if you accidentally post a bug that already has been reported.
 
-## Next Step (for developers): [🚧 The Flashcord Module Template](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Module-Template)
+## Next Step (for developers): [🚧 The Flashcord Store Template](https://github.com/SiriusBYT/flashcord/wiki/The-Flashcord-Store-Template)
