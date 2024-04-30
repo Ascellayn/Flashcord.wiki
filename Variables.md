@@ -1,6 +1,6 @@
 # 📜 Variables (Non-Modules)
 In order to modify any Flashcord Variable, you must add this **at the end of your QuickCSS**, below is an example of how it should look like:
-```
+```css
 @import url("https://sirio-network.com/flashcord/sid.css");
 
 :root {
@@ -17,7 +17,7 @@ These variables drastically change the look and feel of Flashcord when modified.
 ### 🚦Animation Control
 As the name implies, these variables control the speed of animations in Flashcord, please note that they're different from **transitions**, animations cannot be controlled by the user depending on what they're doing. An example of an animation is the fading in of certain elements.
 
-```
+```css
 :root {
     --Flashcord-Animation_Multiplier: 1;
     --Flashcord-Animation_XFast: calc(var(--Flashcord-Animation_Multiplier, 1) * 62.5ms);
@@ -31,7 +31,7 @@ As the name implies, these variables control the speed of animations in Flashcor
 ```
 ### 🚥 Transition Control
 This is very similar to animations, except the elements affected are those who get modified if the user is doing something specific. An example of a transition is the user hovering the channel list, causing it to slide to reveal itself.
-```
+```css
 :root {
     --Flashcord-Animation_Multiplier: 1;
     --Flashcord-Transition_XFast: calc(var(--Flashcord-Transition_Multiplier, 1) * 62.5ms);
@@ -43,7 +43,7 @@ This is very similar to animations, except the elements affected are those who g
 ```
 ### 👓 Blur Control
 These variables controls if you're blind or not. Okay maybe not unfortunately, Flashcord isn't a cure for vision problems (unfortunately). An example of where blur is used is when you are hovering on a focused image. **Flashcord's blurs are a major performance issue on really low-end systems, disable them by setting each variable to 0.**
-```
+```css
 :root {
     --Flashcord-Blur_Multiplier: 1;
     --Flashcord-Blur_Heavy: calc(var(--Flashcord-Blur_Multiplier, 1) * 16px);
@@ -54,7 +54,7 @@ These variables controls if you're blind or not. Okay maybe not unfortunately, F
 ```
 ## 💥 General Variables 
 Theses are random variables that still drastically changes Flashcord's looks:
-```
+```css
 :root {
     --Flashcord-Font_Primary: "Roboto"; /* This font is used everywhere else in Flashcord */
     --Flashcord-Font_Monospace: "Fixedsys Excelsior";
@@ -78,7 +78,7 @@ Theses are random variables that still drastically changes Flashcord's looks:
 
 ## 🎨 Color Variables 
 These variables are automatically used for their respective Light/Dark themes (For example, --Flashcord-Text_Dark controls all the text's color in Dark Themes such as Terminal Mode)
-```
+```css
 :root {
     --Flashcord-Text_Light: rgba(0,0,0,0.95);
     --Flashcord-Text_Dark: rgba(255,255,255,0.95);
@@ -107,7 +107,7 @@ These variables are responsable for modifying specific elements of the advanced 
 
 ### 🖼️ Custom Background Mode
 The Custom Background Mode is an advanced theme that lets you choose any background image you want, the following variables lets you change the image and also edit how blurry and dark it is. To edit the default background and the filter you must add this at the end of your QuickCSS:
-```
+```css
 :root {
     /* Replace the URL with the URL of your image, the URL must be in quotes. Below is the default value.
     Any image that can be opened in a web browser should work, this means that yes, GIFs and animated PNG/WEBM will work. */
@@ -122,7 +122,7 @@ The Custom Background Mode is an advanced theme that lets you choose any backgro
 
 ### 🌈 Iridescent Mode (ThemeHooker) [⚠️ HIGH-END SYSTEMS ONLY]
 If your computer is worthy, then you may customize Iridescent Mode, the most unforgiving theme performance wise of Flashcord. It will also be unforgiving to your brain because it has a lot of variables.
-```
+```css
 :root {
     /* These variables control what animation and its duration it should use for the Background Sliding */
     --Flashcord-Background-Animation_Iridescent-Light: SNDL-Background_MvX;
