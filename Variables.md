@@ -110,7 +110,7 @@ The Custom Background Mode is an advanced theme that lets you choose any backgro
 ```css
 :root {
     /* Replace the URL with the URL of your image, the URL must be in quotes. Below is the default value.
-    Any image that can be opened in a web browser should work, this means that yes, GIFs and animated PNG/WEBM will work. */
+    Any image that can be opened in a web browser should work, this means that yes, GIFs and animated PNG/WEBP will work. */
     --Flashcord-Image_CBM-Light: url("https://sirio-network.com/flashcord/ressources/backgrounds/bgr-test.jpg");
     --Flashcord-Image_CBM-Dark: url("https://sirio-network.com/flashcord/ressources/backgrounds/hypernner.jpg");
 
