@@ -1,3 +1,10 @@
+# Declaring Flashcord as a dead project
+Flashcord has now been archived, no one stepped in to fix/commit Flashcord and people keep assuming Flashcord works while it clearly doesn't and has been left in a broken state for a VERY LONG TIME. I've now decided to entirely kill off the Flashcord project so that people aren't left confused as why it stopped working. If someone is still willing to fix Flashcord in a meaningfull way then this repo will be unarchived. For now it will stay dead.
+
+
+<br>
+
+
 # This page compiles the old pages of how to install Flashcord into one singular page
 The **Flashcord Installer replaced all of those pages**, but is technically slower than this fat page. If you want a more straight forward tutorial, you've clicked on the right place.
 
